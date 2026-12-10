@@ -1,0 +1,48 @@
+{% extends "admin_base.html" %}
+{% block body %}
+<h1>Beta</h1>
+{% if not firestore %}<div class="warn">FIRESTORE_SYNC is off, so there's nothing to show here.</div>{% endif %}
+
+<h2>App version gate</h2>
+<p class="muted">Builds below the minimum see "Please update" and can't continue. Builds below the latest get a gentle banner.</p>
+<form method="post" action="/admin/beta/app-config" class="card" style="display:flex; gap:10px; flex-wrap:wrap; align-items:end">
+  <label>Minimum build<br><input name="min_build" type="number" min="0" value="{{ config.minBuild or 0 }}" style="width:110px"></label>
+  <label>Latest build<br><input name="latest_build" type="number" min="0" value="{{ config.latestBuild or 0 }}" style="width:110px"></label>
+  <label>Message<br><input name="message" value="{{ config.message or '' }}" placeholder="New: faster feed, fixes" style="width:240px"></label>
+  <label>Play Store / App Distribution link<br><input name="android_url" value="{{ config.androidUrl or '' }}" style="width:260px"></label>
+  <label>App Store / TestFlight link<br><input name="ios_url" value="{{ config.iosUrl or '' }}" style="width:260px"></label>
+  <button>Save</button>
+</form>
+
+<h2>Feedback ({{ feedback | length }})</h2>
+<p>
+  <a href="/admin/beta">All</a> · <a href="/admin/beta?kind=bug">🐞 Bugs</a> · <a href="/admin/beta?kind=idea">💡 Ideas</a> ·
+  <a href="/admin/beta?kind=love">💕 Love</a> · <a href="/admin/beta?kind=other">Other</a>
+</p>
+<table><tr><th>When</th><th>Who</th><th>What</th><th>Build</th><th>Status</th></tr>
+{% for f in feedback %}<tr>
+<td>{{ f.createdAt.strftime("%d %b %H:%M") if f.createdAt and f.createdAt.strftime else f.createdAt }}</td>
+<td>{{ f.name or "—" }}<div class="muted">{{ f.uid }}</div></td>
+<td><b>{{ {"bug": "🐞", "idea": "💡", "love": "💕"}.get(f.kind, "💬") }}</b> {{ f.text }}{% if f.screen %}<div class="muted">on {{ f.screen }}</div>{% endif %}</td>
+<td>{{ f.appBuild }} · {{ f.platform }}</td>
+<td><form method="post" action="/admin/beta/feedback/{{ f.id }}">
+  <select name="status" onchange="this.form.submit()">
+    {% for s in ["new", "planned", "done", "wontfix"] %}<option value="{{ s }}" {{ "selected" if f.status == s }}>{{ s }}</option>{% endfor %}
+  </select></form></td>
+</tr>{% else %}<tr><td colspan="5" class="muted">No feedback yet.</td></tr>{% endfor %}
+</table>
+
+<h2>App errors (most frequent first)</h2>
+<table><tr><th>Count</th><th>Error</th><th>Builds</th><th>Last seen</th><th>Status</th></tr>
+{% for e in errors %}<tr>
+<td><b>{{ e.count }}</b>{% if e.fatal %}<br><span class="pill declined">crash</span>{% endif %}</td>
+<td><b>{{ e.message }}</b><details><summary class="muted">stack</summary><pre style="white-space:pre-wrap; font-size:11px">{{ e.stack }}</pre></details></td>
+<td>{{ (e.builds or []) | sort | join(", ") }}<div class="muted">{{ (e.platforms or []) | join(", ") }}</div></td>
+<td>{{ e.lastAt.strftime("%d %b %H:%M") if e.lastAt and e.lastAt.strftime else e.lastAt }}</td>
+<td><form method="post" action="/admin/beta/errors/{{ e.id }}">
+  <select name="status" onchange="this.form.submit()">
+    {% for s in ["open", "fixed", "ignored"] %}<option value="{{ s }}" {{ "selected" if e.status == s }}>{{ s }}</option>{% endfor %}
+  </select></form></td>
+</tr>{% else %}<tr><td colspan="5" class="muted">No errors reported. 🎉</td></tr>{% endfor %}
+</table>
+{% endblock %}

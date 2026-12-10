@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Check in · Starlit partner{% endblock %}
+{% block body %}
+<div class="center card">
+  <h1>{{ (b.names or {}).values() | join(" & ") }}</h1>
+  <p>{{ b.venue.name }} · {{ local.strftime("%a %d %b, %I:%M %p") }}<br>Table for {{ b.party_size }}{% if b.deposit_paise %} · {{ b.deposit_paise | rupees }} deposit to take off the bill{% endif %}</p>
+  <p><span class="pill {{ b.status }}">{{ b.status.replace("_", " ") }}</span></p>
+  {% if b.status == "confirmed" %}<form method="post"><button>Check them in</button></form>{% endif %}
+  <p><a href="/partner">All bookings</a></p>
+</div>
+{% endblock %}

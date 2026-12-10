@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block title %}{{ p.name }} · Starlit partner{% endblock %}
+{% block header %}<header><b>✨ {{ p.name }}</b><a href="/partner/logout">Sign out</a></header>{% endblock %}
+{% block body %}
+{% if p.vendor_key %}
+<h1>Surprises to deliver</h1>
+<p class="muted">Deliver to the table before the time shown. Don't tell the guest who it's for until they sit down: it's a surprise.</p>
+<table><tr><th>Deliver by</th><th>What</th><th>For</th><th>Where</th><th></th></tr>
+{% for x in deliveries %}<tr><td>{{ ist(x.d.deliverAt).strftime("%a %d %b, %I:%M %p") if x.d.deliverAt else "" }}</td>
+<td>{% for i in x["items"] %}{{ i.qty }} × {{ i.name }}<br>{% endfor %}{% if x.d.note %}<div class="muted">Card: "{{ x.d.note }}"</div>{% endif %}</td>
+<td>{{ x.d["for"] }}<div class="muted">from {{ x.d["from"] }}</div></td><td>{{ x.d.venue }}<div class="muted">{{ x.d.address }}</div></td>
+<td>{% if x.done %}<span class="pill paid">delivered</span>{% else %}<form method="post" action="/partner/orders/{{ x.payment.id }}/delivered" class="inline"><button>Delivered</button></form>{% endif %}</td></tr>
+{% else %}<tr><td colspan="5" class="muted">Nothing to deliver right now.</td></tr>{% endfor %}
+</table>
+{% endif %}
+{% if p.kind == "venue" %}
+<h1>Bookings</h1>
+<p class="muted">To check guests in, scan the QR code in their Starlit app with this phone's camera.</p>
+<table><tr><th>When</th><th>Guests</th><th>Venue</th><th>Status</th><th></th></tr>
+{% for b in bookings %}{% set t = local(b) %}<tr>
+<td>{{ t.strftime("%a %d %b, %I:%M %p") }}</td><td>{{ (b.names or {}).values() | join(" & ") }}<div class="muted">table for {{ b.party_size }}{% if b.deposit_paise %} · {{ b.deposit_paise | rupees }} deposit paid{% endif %}</div></td>
+<td>{{ b.venue.name }}</td><td><span class="pill {{ b.status }}">{{ b.status.replace("_", " ") }}</span></td>
+<td>{% if b.status == "requested" %}
+<form method="post" action="/partner/bookings/{{ b.id }}/confirm" class="inline"><button>Confirm</button></form>
+<form method="post" action="/partner/bookings/{{ b.id }}/decline" class="inline"><button class="ghost">Decline</button></form>
+{% elif b.status == "confirmed" and now > utc(b.slot) %}
+<form method="post" action="/partner/bookings/{{ b.id }}/no-show" class="inline"><button class="ghost">No-show</button></form>
+{% endif %}</td></tr>
+{% else %}<tr><td colspan="5" class="muted">No upcoming bookings.</td></tr>{% endfor %}
+</table>
+<h2>Not taking bookings</h2>
+<table><tr><th>When</th><th>Venue</th><th>Why</th><th></th></tr>
+{% for x in blackouts %}<tr><td>{{ at_venue(x.starts_at, x.venue_id).strftime("%a %d %b, %H:%M") }} – {{ at_venue(x.ends_at, x.venue_id).strftime("%H:%M") }}</td><td>{{ x.venue_id }}</td><td>{{ x.reason }}</td><td><form method="post" action="/partner/blackouts/{{ x.id }}/delete" class="inline"><button class="ghost">Remove</button></form></td></tr>
+{% else %}<tr><td colspan="4" class="muted">None.</td></tr>{% endfor %}
+</table>
+<form method="post" action="/partner/blackouts" class="card grid2" style="margin-top:12px">
+  <div><label>Venue</label><select name="venue_id">{% for v in p.venues %}<option value="{{ v.id }}">{{ v.name }}</option>{% endfor %}</select></div>
+  <div><label>Day</label><input name="day" type="date" required></div>
+  <div><label>From</label><input name="start" type="time" value="18:00" required></div>
+  <div><label>To</label><input name="end" type="time" value="23:00" required></div>
+  <div><label>Why (optional)</label><input name="reason" placeholder="Private event"></div>
+  <div><button>Stop bookings then</button></div>
+</form>
+{% endif %}
+<h2>Earnings</h2>
+<p>Your share so far {{ balance.netPaise | rupees }} (after {{ balance.commissionPaise | rupees }} Starlit commission). Waiting to be paid: <b>{{ balance.unpaidPaise | rupees }}</b>.</p>
+{% for o in payouts %}<p class="muted">{{ o.created_at.strftime("%d %b %Y") }}: {{ o.amount_paise | rupees }} <span class="pill {{ o.status }}">{{ o.status }}</span> {{ o.reference }}</p>{% endfor %}
+{% endblock %}

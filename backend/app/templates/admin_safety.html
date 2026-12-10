@@ -1,0 +1,43 @@
+{% extends "admin_base.html" %}
+{% block body %}
+<h1>Trust &amp; safety</h1>
+{% if not firestore %}<div class="warn">FIRESTORE_SYNC is off, so there's nothing to show here. Turn it on to review selfies and reports.</div>{% endif %}
+
+<h2>Selfies to check ({{ verifications | length }})</h2>
+<p class="muted">Approve only if it's clearly the same person as the profile photos, doing the pose asked for.</p>
+<div class="grid2">
+{% for v in verifications %}
+<div class="card">
+  <b>{{ v.name }}</b> <span class="muted">· {{ v.uid }}</span>
+  <p>Asked to: <b>{{ v.pose }}</b></p>
+  <div style="display:flex; gap:8px; flex-wrap:wrap">
+    <figure style="margin:0"><img src="{{ v.selfieUrl }}" alt="Selfie" style="width:140px; height:180px; object-fit:cover; border-radius:10px"><figcaption class="muted">Selfie</figcaption></figure>
+    {% for ph in v.photos %}<figure style="margin:0"><img src="{{ ph }}" alt="Profile photo" style="width:110px; height:140px; object-fit:cover; border-radius:10px"><figcaption class="muted">Profile</figcaption></figure>{% endfor %}
+  </div>
+  <form method="post" action="/admin/safety/verifications/{{ v.uid }}" style="margin-top:10px">
+    <button name="decision" value="approve">Approve</button>
+    <input name="reason" placeholder="Reason if rejecting" style="width:170px">
+    <button class="danger" name="decision" value="reject">Reject</button>
+  </form>
+</div>
+{% else %}<p class="muted">Nothing waiting.</p>{% endfor %}
+</div>
+
+<h2>Open reports ({{ reports | length }})</h2>
+<table><tr><th>When</th><th>About</th><th>From</th><th>What</th><th>Do</th></tr>
+{% for r in reports %}<tr>
+<td>{{ r.createdAt.strftime("%d %b %H:%M") if r.createdAt and r.createdAt.strftime else r.createdAt }}{% if r.priority == "urgent" %}<br><span class="pill declined">urgent</span>{% endif %}</td>
+<td><b>{{ r.targetName }}</b><div class="muted">{{ r.target }}</div></td>
+<td>{{ r.reporterName }}</td>
+<td><b>{{ r.reason.replace("_", " ") }}</b><div>{{ r.details }}</div>{% if r.context %}<div class="muted">{% for k, v in r.context.items() %}{{ k }}: {{ v }} {% endfor %}</div>{% endif %}</td>
+<td><form method="post" action="/admin/safety/reports/{{ r.id }}">
+  <input name="note" placeholder="Note (internal)" style="width:150px"><br>
+  <button class="ghost" name="action" value="dismiss">Dismiss</button>
+  <button class="ghost" name="action" value="warn">Warn</button>
+  <button class="danger" name="action" value="suspend">Suspend</button>
+  <button class="ghost" name="action" value="unsuspend">Lift pause</button>
+</form></td></tr>
+{% else %}<tr><td colspan="5" class="muted">No open reports.</td></tr>{% endfor %}
+</table>
+<p class="muted">Profiles reported by 3 different people in 30 days, or reported as under 18, are paused automatically until someone here looks. "Lift pause" restores them.</p>
+{% endblock %}

@@ -1,0 +1,20 @@
+# Local: PostgreSQL + the API with fake payments.   docker compose up --build
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: starlit
+      POSTGRES_PASSWORD: starlit
+      POSTGRES_DB: starlit
+    ports: ["5432:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+  api:
+    build: .
+    depends_on: [db]
+    env_file: [.env]
+    environment:
+      DATABASE_URL: postgresql+psycopg://starlit:starlit@db:5432/starlit
+      PORT: "8000"
+    ports: ["8000:8000"]
+volumes:
+  pgdata:

@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Test payment{% endblock %}
+{% block body %}
+<div class="center card">
+  <p class="pill held">TEST MODE · no real money</p>
+  <h1>{{ p.amount_paise | rupees }}</h1>
+  <p>{{ "Table deposit (credited to your bill)" if p.purpose == "deposit" else "Flowers & chocolates for your date" }}</p>
+  <form method="post"><input type="hidden" name="action" value="pay"><button>Pay {{ p.amount_paise | rupees }}</button></form>
+  <form method="post" style="margin-top:10px"><input type="hidden" name="action" value="cancel"><button class="ghost">Cancel</button></form>
+</div>
+{% endblock %}

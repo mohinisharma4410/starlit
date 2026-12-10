@@ -1,0 +1,8 @@
+{% extends "admin_base.html" %}
+{% block body %}
+<h1>Bookings</h1>
+<table><tr><th>Time (UTC)</th><th>Venue</th><th>Guests</th><th>Status</th><th>Deposit</th></tr>
+{% for b in bookings %}<tr><td>{{ b.slot.strftime("%d %b %H:%M") }}</td><td>{{ b.venue.name }}</td><td>{{ (b.names or {}).values() | join(" & ") }}</td><td><span class="pill {{ b.status }}">{{ b.status }}</span></td><td>{{ b.deposit_paise | rupees }}</td></tr>
+{% else %}<tr><td colspan="5" class="muted">No bookings yet.</td></tr>{% endfor %}
+</table>
+{% endblock %}

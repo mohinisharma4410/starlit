@@ -1,0 +1,9 @@
+{% extends "admin_base.html" %}
+{% block body %}
+<h1>Payments</h1>
+<table><tr><th>When</th><th>For</th><th>Amount</th><th>Status</th><th>Refunded</th><th></th></tr>
+{% for p in payments %}<tr><td>{{ p.created_at.strftime("%d %b %H:%M") }}</td><td>{{ p.purpose }}<div class="muted">{{ p.provider }} {{ p.provider_payment_id or "" }}</div></td><td>{{ p.amount_paise | rupees }}</td><td><span class="pill {{ p.status }}">{{ p.status }}</span></td><td>{{ p.refunded_paise | rupees }}</td>
+<td>{% if p.status == "paid" and p.refunded_paise < p.amount_paise %}<form method="post" action="/admin/payments/{{ p.id }}/refund" class="inline"><input name="rupees" type="number" style="width:90px" value="{{ ((p.amount_paise - p.refunded_paise) / 100) | int }}"> <button class="danger">Refund</button></form>{% endif %}</td></tr>
+{% else %}<tr><td colspan="6" class="muted">No payments yet.</td></tr>{% endfor %}
+</table>
+{% endblock %}

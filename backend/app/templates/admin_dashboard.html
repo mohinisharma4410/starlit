@@ -1,0 +1,14 @@
+{% extends "admin_base.html" %}
+{% block body %}
+<h1>Overview</h1>
+{% for w in warnings %}<div class="warn">⚠️ {{ w }}</div>{% endfor %}
+<div class="cards">
+  <div class="card"><div class="muted">Payments received</div><div class="n">{{ paid | rupees }}</div></div>
+  <div class="card"><div class="muted">Refunded</div><div class="n">{{ refunded | rupees }}</div></div>
+  <div class="card"><div class="muted">Starlit commission</div><div class="n">{{ commission | rupees }}</div></div>
+  <div class="card"><div class="muted">Partners</div><div class="n">{{ partners.get('active', 0) }}</div><div class="muted">active · {{ partners.get('pending', 0) }} pending</div></div>
+</div>
+<h2>Bookings by status</h2>
+<p>{% for k, v in counts.items() %}<span class="pill {{ k }}">{{ k }} {{ v }}</span> {% else %}<span class="muted">None yet.</span>{% endfor %}</p>
+<form method="post" action="/admin/expire-holds"><button class="ghost">Release unpaid holds now</button></form>
+{% endblock %}
