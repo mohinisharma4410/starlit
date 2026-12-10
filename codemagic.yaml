@@ -26,11 +26,6 @@ workflows:
 
       - name: iOS settings (minimum version, camera and photo permissions)
         script: |
-          # Firebase needs iOS 15+
-          if [ -f ios/Podfile ]; then
-            sed -i '' "s/^# platform :ios.*/platform :ios, '15.0'/" ios/Podfile
-            grep -q "^platform :ios" ios/Podfile || sed -i '' "1s/^/platform :ios, '15.0'\n/" ios/Podfile
-          fi
           PLIST=ios/Runner/Info.plist
           /usr/libexec/PlistBuddy -c "Delete :NSCameraUsageDescription" $PLIST 2>/dev/null || true
           /usr/libexec/PlistBuddy -c "Add :NSCameraUsageDescription string 'Take a selfie to get verified, or a new profile photo.'" $PLIST
@@ -39,9 +34,17 @@ workflows:
           /usr/libexec/PlistBuddy -c "Set :CFBundleDisplayName Starlit" $PLIST 2>/dev/null \
             || /usr/libexec/PlistBuddy -c "Add :CFBundleDisplayName string Starlit" $PLIST
 
-      - name: Get packages
+      - name: Get packages and pods
         script: |
           flutter pub get
+          # Flutter writes ios/Podfile on its first iOS build step
+          flutter build ios --config-only --release --no-codesign
+          # Firebase needs iOS 15+
+          sed -i '' "s/^# *platform :ios.*/platform :ios, '15.0'/" ios/Podfile
+          if ! grep -q "^platform :ios" ios/Podfile; then
+            { echo "platform :ios, '15.0'"; cat ios/Podfile; } > /tmp/Podfile && mv /tmp/Podfile ios/Podfile
+          fi
+          sed -i '' "s/IPHONEOS_DEPLOYMENT_TARGET = [0-9.]*;/IPHONEOS_DEPLOYMENT_TARGET = 15.0;/g" ios/Runner.xcodeproj/project.pbxproj
           cd ios && pod install --repo-update
 
       - name: Build (no code signing)
