@@ -34,18 +34,20 @@ workflows:
           /usr/libexec/PlistBuddy -c "Set :CFBundleDisplayName Starlit" $PLIST 2>/dev/null \
             || /usr/libexec/PlistBuddy -c "Add :CFBundleDisplayName string Starlit" $PLIST
 
-      - name: Get packages and pods
+      - name: Get packages (Swift Package Manager or CocoaPods)
         script: |
           flutter pub get
-          # Flutter writes ios/Podfile on its first iOS build step
           flutter build ios --config-only --release --no-codesign
           # Firebase needs iOS 15+
-          sed -i '' "s/^# *platform :ios.*/platform :ios, '15.0'/" ios/Podfile
-          if ! grep -q "^platform :ios" ios/Podfile; then
-            { echo "platform :ios, '15.0'"; cat ios/Podfile; } > /tmp/Podfile && mv /tmp/Podfile ios/Podfile
-          fi
           sed -i '' "s/IPHONEOS_DEPLOYMENT_TARGET = [0-9.]*;/IPHONEOS_DEPLOYMENT_TARGET = 15.0;/g" ios/Runner.xcodeproj/project.pbxproj
-          cd ios && pod install --repo-update
+          # New Flutter versions use Swift Package Manager and have no Podfile: nothing more to do.
+          if [ -f ios/Podfile ]; then
+            sed -i '' "s/^# *platform :ios.*/platform :ios, '15.0'/" ios/Podfile
+            if ! grep -q "^platform :ios" ios/Podfile; then
+              { echo "platform :ios, '15.0'"; cat ios/Podfile; } > /tmp/Podfile && mv /tmp/Podfile ios/Podfile
+            fi
+            cd ios && pod install --repo-update
+          fi
 
       - name: Build (no code signing)
         script: |
