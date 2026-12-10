@@ -1,0 +1,79 @@
+name: starlit
+description: Kundli-matched dating with a built-in date planner.
+publish_to: "none"
+version: 0.10.0+10
+
+environment:
+  sdk: ^3.6.0
+  flutter: ">=3.32.0" # CardThemeData / DialogThemeData
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1
+  go_router: ^14.6.2
+  # Firebase (FlutterFire BoM: firebase_core 3.x pairs with these majors)
+  firebase_core: ^3.8.1
+  firebase_auth: ^5.3.4
+  cloud_firestore: ^5.6.0
+  cloud_functions: ^5.2.0
+  firebase_storage: ^12.3.7
+  firebase_messaging: ^15.1.6
+  # Kept on 6.x on purpose: 7.x replaced the whole sign-in API.
+  google_sign_in: ^6.2.2
+  image_picker: ^1.1.2
+  url_launcher: ^6.3.1
+  # Phase 8: the partner backend (bookings, payments, place search) and the check-in QR code
+  http: ^1.2.2
+  qr_flutter: ^4.1.0
+  # Phase 10: photos cached on disk
+  cached_network_image: ^3.4.1
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  # Phase 10: on-device end-to-end tests and store screenshots
+  integration_test:
+    sdk: flutter
+  # Phase 10: `dart run flutter_launcher_icons` writes the app icon into android/ and ios/
+  flutter_launcher_icons: ^0.14.3
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/data/cities.json
+    - assets/data/venues_bengaluru.json
+    - assets/data/shop_bengaluru.json
+    - assets/data/activities_bengaluru.json
+    - assets/legal/
+
+  fonts:
+    - family: Fraunces
+      fonts:
+        - asset: assets/fonts/Fraunces-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Fraunces-Bold.ttf
+          weight: 700
+    - family: DMSans
+      fonts:
+        - asset: assets/fonts/DMSans-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/DMSans-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/DMSans-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/DMSans-Bold.ttf
+          weight: 700
+
+# Phase 10: app icon (art from tools/release/make_icon.py)
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/brand/icon.png
+  adaptive_icon_background: "#F6E2E9"
+  adaptive_icon_foreground: assets/brand/icon_foreground.png
+  remove_alpha_ios: true
+  min_sdk_android: 23

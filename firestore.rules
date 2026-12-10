@@ -1,0 +1,240 @@
+rules_version = '2';
+
+// Phase 9. Tightened per collection as features land (see docs/PROJECT_PLAN.md §9).
+// Tested by tests/rules (Firebase emulator).
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() { return request.auth != null; }
+    function isOwner(uid) { return signedIn() && request.auth.uid == uid; }
+    function incoming() { return request.resource.data; }
+    function optString(key, maxLen) {
+      return !(key in incoming()) || (incoming()[key] is string && incoming()[key].size() <= maxLen);
+    }
+    function optList(key, maxLen) {
+      return !(key in incoming()) || (incoming()[key] is list && incoming()[key].size() <= maxLen);
+    }
+    function optMap(key) { return !(key in incoming()) || incoming()[key] is map; }
+    function optInt(key, lo, hi) {
+      return !(key in incoming()) || (incoming()[key] is int && incoming()[key] >= lo && incoming()[key] <= hi);
+    }
+
+    // Fields only the server (Cloud Functions / Admin SDK) may set.
+    function serverFieldsUntouched() {
+      return resource == null
+        ? !incoming().keys().hasAny(['kundliReady', 'verified', 'suspended'])
+        : !incoming().diff(resource.data).affectedKeys().hasAny(['kundliReady', 'verified', 'suspended']);
+    }
+
+    function validProfile() {
+      return incoming().keys().hasOnly([
+          'name', 'gender', 'interestedIn', 'bio', 'photos', 'age',
+          'foodPrefs', 'datePrefs', 'littleThings', 'city',
+          'maxDistanceKm', 'ageMin', 'ageMax',
+          'onboardingStep', 'onboardingComplete', 'kundliReady',
+          'verified', 'suspended',  // server-set (Phase 9): see serverFieldsUntouched
+          'createdAt', 'updatedAt'])
+        && optString('name', 30)
+        && (!('gender' in incoming()) || incoming().gender in ['man', 'woman', 'nonbinary'])
+        && optList('interestedIn', 3)
+        && optString('bio', 300)
+        && optList('photos', 6)
+        && optInt('age', 18, 120)
+        && optMap('foodPrefs') && optMap('datePrefs') && optMap('littleThings') && optMap('city')
+        && optInt('maxDistanceKm', 1, 500)
+        && optInt('ageMin', 18, 100) && optInt('ageMax', 18, 100)
+        && optInt('onboardingStep', 0, 10)
+        && (!('onboardingComplete' in incoming()) || incoming().onboardingComplete is bool);
+    }
+
+    match /users/{uid} {
+      allow read: if signedIn();
+      allow create, update: if isOwner(uid) && validProfile() && serverFieldsUntouched();
+      allow delete: if false; // account deletion goes through a Cloud Function (Phase 9)
+
+      // Raw birth details (Phase 9): encrypted by the save_birth function; nobody
+      // reads or writes them from the app (falls through to private/{doc} below).
+      // The owner gets them back through get_my_birth.
+
+      // Messages from Starlit to this person (photo removed, verification result).
+      match /private/notices {
+        allow read: if isOwner(uid);
+        allow write: if false;
+      }
+
+      // What they agreed to, and when (DPDP Act consent record).
+      match /private/consents {
+        allow read: if isOwner(uid);
+        allow create, update: if isOwner(uid)
+          && incoming().keys().hasOnly(['terms', 'privacy', 'birthData', 'age18', 'at'])
+          && incoming().at == request.time
+          && (!('birthData' in incoming()) || incoming().birthData is bool)
+          && (!('age18' in incoming()) || incoming().age18 is bool)
+          && optString('terms', 20) && optString('privacy', 20);
+        allow delete: if false;
+      }
+
+      // A trusted contact for "Share my date" (only on this person's account).
+      match /private/safety {
+        allow read, delete: if isOwner(uid);
+        allow create, update: if isOwner(uid)
+          && incoming().keys().hasOnly(['trustedName', 'trustedPhone', 'updatedAt'])
+          && optString('trustedName', 40) && optString('trustedPhone', 16);
+      }
+
+      // Push tokens for this user's devices: owner writes, server reads.
+      match /private/fcm {
+        allow read: if isOwner(uid);
+        allow write: if isOwner(uid)
+          && incoming().keys().hasOnly(['tokens', 'updatedAt'])
+          && incoming().tokens is list && incoming().tokens.size() <= 20;
+      }
+
+      // Friendly summary (moon sign, star): written by the server, readable by the owner.
+      match /private/stars {
+        allow read: if isOwner(uid);
+        allow write: if false;
+      }
+
+      // Surprise flowers/chocolates for a date: ONLY the buyer can read their own
+      // order (the recipient must not see it). Written by the place_order function.
+      match /orders/{dateId} {
+        allow read: if isOwner(uid);
+        allow write: if false;
+      }
+
+      // Kundli internals: server only. Nobody reads this from a client.
+      match /private/{doc} {
+        allow read, write: if false;
+      }
+    }
+
+    // Likes and passes: written only by the `swipe` Cloud Function, which checks
+    // the two people are a mutual fit. Readable by the person who swiped.
+    match /swipes/{uid}/outgoing/{target} {
+      allow read: if isOwner(uid);
+      allow write: if false;
+    }
+
+    // Mutual likes: created only by the server; readable by the two people in it.
+    // A member may only reset their OWN unread count to 0 and stamp their OWN
+    // readAt with the server time (read receipts). Everything else is server-only.
+    match /pairs/{pairId} {
+      allow read: if signedIn() && request.auth.uid in resource.data.users;
+      allow update: if signedIn() && request.auth.uid in resource.data.users
+        && incoming().diff(resource.data).affectedKeys().hasOnly(['unread', 'readAt'])
+        && incoming().unread.diff(resource.data.unread).affectedKeys().hasOnly([request.auth.uid])
+        && incoming().unread[request.auth.uid] == 0
+        && incoming().readAt.diff(resource.data.readAt).affectedKeys().hasOnly([request.auth.uid])
+        && incoming().readAt[request.auth.uid] == request.time;
+      allow create, delete: if false;
+    }
+
+    // Chat: only the two people in the pair. Messages are immutable, must come
+    // from the signed-in sender, be 1–1000 characters, and carry the server time.
+    match /chats/{pairId}/messages/{messageId} {
+      function members() {
+        return get(/databases/$(database)/documents/pairs/$(pairId)).data.users;
+      }
+      allow read: if signedIn() && request.auth.uid in members();
+      allow create: if signedIn() && request.auth.uid in members()
+        && get(/databases/$(database)/documents/pairs/$(pairId)).data.get('closed', false) != true
+        && incoming().keys().hasOnly(['senderId', 'text', 'type', 'createdAt'])
+        && incoming().senderId == request.auth.uid
+        && incoming().type == 'text'
+        && incoming().text is string
+        && incoming().text.size() > 0 && incoming().text.size() <= 1000
+        && incoming().createdAt == request.time;
+      allow update, delete: if false;
+    }
+
+    // Places to go: anyone signed in can browse; only admins/seed scripts write.
+    match /venues/{venueId} {
+      allow read: if signedIn();
+      allow write: if false;
+    }
+
+    // Flowers & chocolates catalogue: browse when signed in; admin/seed writes only.
+    match /shopItems/{itemId} {
+      allow read: if signedIn();
+      allow write: if false;
+    }
+
+    // Date invites and plans: readable by the two people; written only by the
+    // propose_date / respond_date functions (they check opening hours etc.).
+    match /dates/{dateId} {
+      allow read: if signedIn() && request.auth.uid in resource.data.users;
+      allow write: if false;
+    }
+
+    // Things to do for Day Out: browse when signed in; seed/admin writes only.
+    match /activities/{activityId} {
+      allow read: if signedIn();
+      allow write: if false;
+    }
+
+    // The pair's shared Day Out plan (Phase 7). generate_day_out creates it and
+    // book_day_out_stop books tables; both people edit the stops directly (in a
+    // transaction), and may touch nothing else: not the day's inputs, not the
+    // bookings, not who it belongs to. Each edit bumps the version by one and
+    // says who made it, so the other person can be told.
+    match /dayOuts/{pairId} {
+      // Checked against the pair (not the plan) so the app can listen before a plan exists.
+      allow read: if signedIn()
+        && request.auth.uid in get(/databases/$(database)/documents/pairs/$(pairId)).data.users;
+      allow create, delete: if false;
+      allow update: if signedIn()
+        && request.auth.uid in resource.data.users
+        && request.resource.data.diff(resource.data).affectedKeys()
+             .hasOnly(['stops', 'version', 'lastChange', 'updatedBy', 'updatedAt'])
+        && incoming().version == resource.data.version + 1
+        && incoming().updatedBy == request.auth.uid
+        && incoming().updatedAt == request.time
+        && incoming().stops is list && incoming().stops.size() <= 10
+        && incoming().lastChange is map
+        && incoming().lastChange.keys().hasOnly(['by', 'kind', 'summary', 'at'])
+        && incoming().lastChange.by == request.auth.uid
+        && incoming().lastChange.kind == 'edit'
+        && incoming().lastChange.summary is string && incoming().lastChange.summary.size() <= 120
+        && incoming().lastChange.at == request.time;
+    }
+
+    // People this person blocked (or who blocked them): listed in Settings. Server writes.
+    match /blocks/{uid}/users/{other} {
+      allow read: if isOwner(uid);
+      allow write: if false;
+    }
+
+    // Selfie verification status: the owner sees where it is. Server writes.
+    match /verifications/{uid} {
+      allow read: if isOwner(uid);
+      allow write: if false;
+    }
+
+    // Safety switches (e.g. first dates at partner venues only): readable by the app.
+    match /config/safety {
+      allow read: if signedIn();
+      allow write: if false;
+    }
+
+    // Minimum app version etc. (Phase 10). Read before sign-in too, so an
+    // outdated build can ask people to update. Admin writes.
+    match /config/app {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    // feedback/{id} and clientErrors/{id} (Phase 10): written by functions,
+    // read in the admin panel; closed to the app (fall through to "closed").
+    // reports/{id}: server only (report_user, moderation), falls through to "closed".
+    // venueFeedback/{dateId}_{uid}: private after-date feedback (Phase 6). Server
+    // only, never readable from the app, also falls through to "closed".
+    // pairs.dayOutUnlocked / firstDateId and dates.metConfirmations are written
+    // only by confirm_met; the pair and date rules above already refuse them.
+
+    // Everything else is closed until its phase adds rules.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
