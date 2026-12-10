@@ -1,0 +1,6431 @@
+{
+ "now": "2026-12-07T10:00:00+05:30",
+ "cases": [
+  {
+   "inputs": {
+    "date": "2026-12-12",
+    "start": "07:00",
+    "end": "11:00",
+    "mood": "chill",
+    "budget": "easy"
+   },
+   "a": {
+    "diet": "veg",
+    "cuisines": [
+     "italian"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "cosy"
+    ],
+    "hobbies": [
+     "art",
+     "music",
+     "fitness",
+     "trekking"
+    ],
+    "lat": 12.9211,
+    "lon": null
+   },
+   "b": {
+    "diet": "jain",
+    "cuisines": [
+     "mexican"
+    ],
+    "allergies": [],
+    "budget": "lt1000",
+    "vibes": [
+     "cosy"
+    ],
+    "hobbies": [
+     "travel",
+     "movies",
+     "art",
+     "cricket",
+     "music"
+    ],
+    "lat": 13.0326,
+    "lon": 77.6761
+   },
+   "stops": [
+    {
+     "refId": "kingfisher-lake-promenade",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "hilltop-sunset-point",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "chapter-one-bookstore",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": 600
+    }
+   ],
+   "times": [
+    [
+     0,
+     420,
+     480
+    ],
+    [
+     25,
+     505,
+     565
+    ],
+    [
+     30,
+     600,
+     645
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-13",
+    "start": "09:00",
+    "end": "14:00",
+    "mood": "adventurous",
+    "budget": "comfy"
+   },
+   "a": {
+    "diet": "egg",
+    "cuisines": [
+     "south_indian",
+     "thai",
+     "healthy"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "fine_dining",
+     "outdoorsy"
+    ],
+    "hobbies": [
+     "cooking",
+     "gaming",
+     "dancing",
+     "trekking"
+    ],
+    "lat": 12.9144,
+    "lon": 77.6642
+   },
+   "b": {
+    "diet": "egg",
+    "cuisines": [
+     "mexican"
+    ],
+    "allergies": [],
+    "budget": "gt5000",
+    "vibes": [
+     "fine_dining",
+     "quiet"
+    ],
+    "hobbies": [
+     "dancing",
+     "music",
+     "trekking"
+    ],
+    "lat": 12.97,
+    "lon": 77.59
+   },
+   "stops": [
+    {
+     "refId": "bougainvillea-cafe",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "butterfly-garden-trail",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "annapoorna-tiffins",
+     "kind": "food",
+     "meal": "lunch",
+     "notBefore": 750
+    }
+   ],
+   "times": [
+    [
+     0,
+     540,
+     615
+    ],
+    [
+     20,
+     635,
+     695
+    ],
+    [
+     15,
+     750,
+     825
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-14",
+    "start": "10:00",
+    "end": "18:00",
+    "mood": "foodie",
+    "budget": "splurge"
+   },
+   "a": {
+    "diet": "veg",
+    "cuisines": [
+     "italian",
+     "healthy",
+     "mexican"
+    ],
+    "allergies": [],
+    "budget": "gt5000",
+    "vibes": [
+     "games"
+    ],
+    "hobbies": [
+     "movies"
+    ],
+    "lat": 13.0307,
+    "lon": 77.6343
+   },
+   "b": {
+    "diet": "nonveg",
+    "cuisines": [
+     "chinese",
+     "continental",
+     "italian",
+     "north_indian"
+    ],
+    "allergies": [],
+    "budget": "2500_5000",
+    "vibes": [
+     "outdoorsy"
+    ],
+    "hobbies": [
+     "gaming"
+    ],
+    "lat": null,
+    "lon": 77.59
+   },
+   "stops": [
+    {
+     "refId": "treehouse-kitchen",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "kingfisher-lake-promenade",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "olive-lane",
+     "kind": "food",
+     "meal": "lunch",
+     "notBefore": null
+    },
+    {
+     "refId": "escape-room-42",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "paper-lantern-cafe",
+     "kind": "food",
+     "meal": "coffee",
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     600,
+     675
+    ],
+    [
+     15,
+     690,
+     750
+    ],
+    [
+     15,
+     765,
+     840
+    ],
+    [
+     40,
+     880,
+     955
+    ],
+    [
+     25,
+     980,
+     1025
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-16",
+    "start": "11:00",
+    "end": "21:00",
+    "mood": "artsy",
+    "budget": "easy"
+   },
+   "a": {
+    "diet": "egg",
+    "cuisines": [
+     "continental",
+     "japanese",
+     "south_indian",
+     "street_food"
+    ],
+    "allergies": [],
+    "budget": "2500_5000",
+    "vibes": [
+     "games"
+    ],
+    "hobbies": [
+     "photography",
+     "movies",
+     "art",
+     "cooking"
+    ],
+    "lat": 12.97,
+    "lon": 77.59
+   },
+   "b": {
+    "diet": "egg",
+    "cuisines": [
+     "japanese"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "live_music",
+     "cosy"
+    ],
+    "hobbies": [
+     "art",
+     "photography"
+    ],
+    "lat": 12.9116,
+    "lon": 77.5803
+   },
+   "stops": [
+    {
+     "refId": "benne-dosa-mane",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "tiffin-tales",
+     "kind": "food",
+     "meal": "lunch",
+     "notBefore": null
+    },
+    {
+     "refId": "heritage-lanes-walk",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "indigo-wall-gallery",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "chapter-one-bookstore",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "bougainvillea-cafe",
+     "kind": "food",
+     "meal": "dinner",
+     "notBefore": 1145
+    }
+   ],
+   "times": [
+    [
+     0,
+     660,
+     735
+    ],
+    [
+     20,
+     755,
+     830
+    ],
+    [
+     10,
+     840,
+     930
+    ],
+    [
+     30,
+     960,
+     1020
+    ],
+    [
+     15,
+     1035,
+     1080
+    ],
+    [
+     35,
+     1145,
+     1235
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-12",
+    "start": "13:00",
+    "end": "20:00",
+    "mood": "chill",
+    "budget": "comfy"
+   },
+   "a": {
+    "diet": "jain",
+    "cuisines": [
+     "japanese"
+    ],
+    "allergies": [],
+    "budget": "gt5000",
+    "vibes": [
+     "quiet",
+     "games"
+    ],
+    "hobbies": [
+     "gaming"
+    ],
+    "lat": 12.9967,
+    "lon": null
+   },
+   "b": {
+    "diet": "egg",
+    "cuisines": [
+     "street_food",
+     "south_indian",
+     "italian",
+     "north_indian"
+    ],
+    "allergies": [
+     "soy"
+    ],
+    "budget": "1000_2500",
+    "vibes": [
+     "cosy",
+     "live_music",
+     "outdoorsy"
+    ],
+    "hobbies": [
+     "music"
+    ],
+    "lat": 12.97,
+    "lon": 77.59
+   },
+   "stops": [
+    {
+     "refId": "tandoor-tales",
+     "kind": "food",
+     "meal": "lunch",
+     "notBefore": null
+    },
+    {
+     "refId": "dice-dragons-board-game-cafe",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "skyline-terrace-deck",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "pebble-lake-walk",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     780,
+     855
+    ],
+    [
+     45,
+     900,
+     990
+    ],
+    [
+     45,
+     1035,
+     1095
+    ],
+    [
+     40,
+     1135,
+     1180
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-13",
+    "start": "16:00",
+    "end": "23:00",
+    "mood": "adventurous",
+    "budget": "splurge"
+   },
+   "a": {
+    "diet": "nonveg",
+    "cuisines": [
+     "mexican",
+     "italian",
+     "japanese"
+    ],
+    "allergies": [
+     "seafood"
+    ],
+    "budget": "gt5000",
+    "vibes": [
+     "quiet",
+     "live_music"
+    ],
+    "hobbies": [
+     "travel"
+    ],
+    "lat": 12.97,
+    "lon": 77.59
+   },
+   "b": {
+    "diet": "veg",
+    "cuisines": [
+     "thai",
+     "italian"
+    ],
+    "allergies": [
+     "soy"
+    ],
+    "budget": "lt1000",
+    "vibes": [
+     "live_music",
+     "fine_dining",
+     "cosy"
+    ],
+    "hobbies": [
+     "photography",
+     "cooking",
+     "travel"
+    ],
+    "lat": 13.016,
+    "lon": 77.5823
+   },
+   "stops": [
+    {
+     "refId": "science-stars-hall",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "kingfisher-lake-promenade",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "little-napoli",
+     "kind": "food",
+     "meal": "dinner",
+     "notBefore": null
+    },
+    {
+     "refId": "thindi-street-food-lane",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     960,
+     1050
+    ],
+    [
+     15,
+     1065,
+     1125
+    ],
+    [
+     30,
+     1155,
+     1245
+    ],
+    [
+     40,
+     1285,
+     1345
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-14",
+    "start": "10:00",
+    "end": "23:30",
+    "mood": "foodie",
+    "budget": "easy"
+   },
+   "a": {
+    "diet": "jain",
+    "cuisines": [
+     "mughlai",
+     "continental"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "outdoorsy"
+    ],
+    "hobbies": [
+     "cooking",
+     "reading",
+     "trekking",
+     "movies"
+    ],
+    "lat": 12.9704,
+    "lon": 77.6773
+   },
+   "b": {
+    "diet": "nonveg",
+    "cuisines": [
+     "south_indian",
+     "mughlai",
+     "healthy"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "rooftop",
+     "quiet"
+    ],
+    "hobbies": [
+     "dancing",
+     "reading",
+     "gaming",
+     "cooking",
+     "music"
+    ],
+    "lat": 12.9482,
+    "lon": 77.7117
+   },
+   "stops": [
+    {
+     "refId": "benne-dosa-mane",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "old-town-flower-market",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "heritage-lanes-walk",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "dice-dragons-board-game-cafe",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "chapter-one-bookstore",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "thindi-street-food-lane",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": 1145
+    }
+   ],
+   "times": [
+    [
+     0,
+     600,
+     675
+    ],
+    [
+     20,
+     695,
+     740
+    ],
+    [
+     15,
+     755,
+     845
+    ],
+    [
+     20,
+     865,
+     955
+    ],
+    [
+     35,
+     990,
+     1035
+    ],
+    [
+     35,
+     1145,
+     1205
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-16",
+    "start": "07:00",
+    "end": "11:00",
+    "mood": "artsy",
+    "budget": "comfy"
+   },
+   "a": {
+    "diet": "egg",
+    "cuisines": [
+     "cafe_bakery",
+     "italian",
+     "south_indian",
+     "continental"
+    ],
+    "allergies": [],
+    "budget": "lt1000",
+    "vibes": [
+     "rooftop",
+     "games",
+     "fine_dining"
+    ],
+    "hobbies": [
+     "travel"
+    ],
+    "lat": 12.9996,
+    "lon": 77.5899
+   },
+   "b": {
+    "diet": "vegan",
+    "cuisines": [
+     "street_food",
+     "thai",
+     "cafe_bakery"
+    ],
+    "allergies": [
+     "nuts"
+    ],
+    "budget": "lt1000",
+    "vibes": [
+     "fine_dining",
+     "rooftop",
+     "quiet"
+    ],
+    "hobbies": [
+     "fitness",
+     "reading"
+    ],
+    "lat": 12.9856,
+    "lon": 77.6692
+   },
+   "stops": [
+    {
+     "refId": "heritage-lanes-walk",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "paper-lantern-cafe",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     420,
+     510
+    ],
+    [
+     35,
+     545,
+     620
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-12",
+    "start": "09:00",
+    "end": "14:00",
+    "mood": "chill",
+    "budget": "splurge"
+   },
+   "a": {
+    "diet": "vegan",
+    "cuisines": [
+     "north_indian",
+     "italian"
+    ],
+    "allergies": [],
+    "budget": "gt5000",
+    "vibes": [
+     "rooftop",
+     "outdoorsy",
+     "games"
+    ],
+    "hobbies": [
+     "photography",
+     "reading",
+     "gaming",
+     "travel",
+     "trekking"
+    ],
+    "lat": 12.9821,
+    "lon": 77.6019
+   },
+   "b": {
+    "diet": "jain",
+    "cuisines": [
+     "thai"
+    ],
+    "allergies": [
+     "egg"
+    ],
+    "budget": "gt5000",
+    "vibes": [
+     "outdoorsy"
+    ],
+    "hobbies": [
+     "fitness"
+    ],
+    "lat": 12.97,
+    "lon": null
+   },
+   "stops": [
+    {
+     "refId": "kale-yeah",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "pebble-lake-walk",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "butterfly-garden-trail",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": 755
+    }
+   ],
+   "times": [
+    [
+     0,
+     540,
+     615
+    ],
+    [
+     15,
+     630,
+     675
+    ],
+    [
+     35,
+     755,
+     815
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-13",
+    "start": "10:00",
+    "end": "18:00",
+    "mood": "adventurous",
+    "budget": "easy"
+   },
+   "a": {
+    "diet": "vegan",
+    "cuisines": [
+     "south_indian"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "live_music",
+     "quiet",
+     "outdoorsy"
+    ],
+    "hobbies": [
+     "gaming",
+     "photography",
+     "fitness",
+     "trekking",
+     "movies"
+    ],
+    "lat": 12.97,
+    "lon": 77.59
+   },
+   "b": {
+    "diet": "vegan",
+    "cuisines": [
+     "italian",
+     "south_indian",
+     "mughlai",
+     "continental"
+    ],
+    "allergies": [
+     "egg"
+    ],
+    "budget": "2500_5000",
+    "vibes": [
+     "games"
+    ],
+    "hobbies": [
+     "cricket",
+     "trekking"
+    ],
+    "lat": 12.9627,
+    "lon": 77.6333
+   },
+   "stops": [
+    {
+     "refId": "butterfly-garden-trail",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "shuttle-court-club",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "strike-zone-bowling",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "hilltop-sunset-point",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "science-stars-hall",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     600,
+     660
+    ],
+    [
+     15,
+     675,
+     735
+    ],
+    [
+     30,
+     765,
+     840
+    ],
+    [
+     50,
+     890,
+     950
+    ],
+    [
+     20,
+     970,
+     1060
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-14",
+    "start": "11:00",
+    "end": "21:00",
+    "mood": "foodie",
+    "budget": "comfy"
+   },
+   "a": {
+    "diet": "veg",
+    "cuisines": [
+     "japanese",
+     "street_food",
+     "mughlai",
+     "cafe_bakery"
+    ],
+    "allergies": [],
+    "budget": "gt5000",
+    "vibes": [
+     "quiet",
+     "rooftop"
+    ],
+    "hobbies": [
+     "cooking",
+     "music",
+     "cricket"
+    ],
+    "lat": null,
+    "lon": 77.5939
+   },
+   "b": {
+    "diet": "jain",
+    "cuisines": [
+     "thai",
+     "south_indian",
+     "cafe_bakery"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "cosy"
+    ],
+    "hobbies": [
+     "movies",
+     "reading",
+     "travel"
+    ],
+    "lat": 12.9025,
+    "lon": 77.6163
+   },
+   "stops": [
+    {
+     "refId": "benne-dosa-mane",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "kale-yeah",
+     "kind": "food",
+     "meal": "lunch",
+     "notBefore": null
+    },
+    {
+     "refId": "little-spice-cooking-class",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "thindi-street-food-lane",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "chapter-one-bookstore",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": 1150
+    }
+   ],
+   "times": [
+    [
+     0,
+     660,
+     735
+    ],
+    [
+     45,
+     780,
+     855
+    ],
+    [
+     25,
+     880,
+     1000
+    ],
+    [
+     40,
+     1040,
+     1100
+    ],
+    [
+     35,
+     1150,
+     1195
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-16",
+    "start": "13:00",
+    "end": "20:00",
+    "mood": "artsy",
+    "budget": "splurge"
+   },
+   "a": {
+    "diet": "nonveg",
+    "cuisines": [
+     "street_food",
+     "thai",
+     "cafe_bakery",
+     "japanese"
+    ],
+    "allergies": [],
+    "budget": "lt1000",
+    "vibes": [
+     "cosy",
+     "fine_dining"
+    ],
+    "hobbies": [
+     "art",
+     "music"
+    ],
+    "lat": 13.0276,
+    "lon": null
+   },
+   "b": {
+    "diet": "nonveg",
+    "cuisines": [
+     "mexican"
+    ],
+    "allergies": [],
+    "budget": "lt1000",
+    "vibes": [
+     "games",
+     "cosy"
+    ],
+    "hobbies": [
+     "reading",
+     "cooking",
+     "photography",
+     "art"
+    ],
+    "lat": 12.97,
+    "lon": 77.59
+   },
+   "stops": [
+    {
+     "refId": "casa-calavera",
+     "kind": "food",
+     "meal": "lunch",
+     "notBefore": null
+    },
+    {
+     "refId": "indigo-wall-gallery",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "the-little-crumb",
+     "kind": "food",
+     "meal": "coffee",
+     "notBefore": 960
+    },
+    {
+     "refId": "chapter-one-bookstore",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "blue-note-listening-room",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     780,
+     855
+    ],
+    [
+     15,
+     870,
+     930
+    ],
+    [
+     15,
+     960,
+     1005
+    ],
+    [
+     15,
+     1020,
+     1065
+    ],
+    [
+     15,
+     1080,
+     1170
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-12",
+    "start": "16:00",
+    "end": "23:00",
+    "mood": "chill",
+    "budget": "easy"
+   },
+   "a": {
+    "diet": "jain",
+    "cuisines": [
+     "south_indian",
+     "street_food"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "live_music"
+    ],
+    "hobbies": [
+     "photography",
+     "fitness",
+     "movies"
+    ],
+    "lat": 12.97,
+    "lon": 77.59
+   },
+   "b": {
+    "diet": "veg",
+    "cuisines": [
+     "north_indian"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "quiet",
+     "rooftop",
+     "games"
+    ],
+    "hobbies": [
+     "trekking"
+    ],
+    "lat": 13.0125,
+    "lon": 77.7489
+   },
+   "stops": [
+    {
+     "refId": "silver-oak-park",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "hilltop-sunset-point",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "blue-note-listening-room",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "skyline-terrace-deck",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     960,
+     1020
+    ],
+    [
+     25,
+     1045,
+     1105
+    ],
+    [
+     35,
+     1140,
+     1230
+    ],
+    [
+     25,
+     1255,
+     1315
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-13",
+    "start": "10:00",
+    "end": "23:30",
+    "mood": "adventurous",
+    "budget": "comfy"
+   },
+   "a": {
+    "diet": "jain",
+    "cuisines": [
+     "healthy",
+     "mughlai",
+     "cafe_bakery"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "live_music",
+     "cosy"
+    ],
+    "hobbies": [
+     "reading",
+     "music"
+    ],
+    "lat": 13.0168,
+    "lon": 77.6286
+   },
+   "b": {
+    "diet": "vegan",
+    "cuisines": [
+     "mexican",
+     "mughlai",
+     "chinese"
+    ],
+    "allergies": [
+     "dairy"
+    ],
+    "budget": "1000_2500",
+    "vibes": [
+     "quiet",
+     "cosy"
+    ],
+    "hobbies": [
+     "cooking",
+     "cricket",
+     "photography"
+    ],
+    "lat": 12.9078,
+    "lon": null
+   },
+   "stops": [
+    {
+     "refId": "sprout-sage",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "rocky-ridge-bouldering",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "sunday-makers-market",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "escape-room-42",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "kingfisher-lake-promenade",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "chapter-one-bookstore",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": 1160
+    }
+   ],
+   "times": [
+    [
+     0,
+     600,
+     675
+    ],
+    [
+     15,
+     690,
+     780
+    ],
+    [
+     15,
+     795,
+     870
+    ],
+    [
+     60,
+     930,
+     1005
+    ],
+    [
+     40,
+     1045,
+     1105
+    ],
+    [
+     40,
+     1160,
+     1205
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-14",
+    "start": "07:00",
+    "end": "11:00",
+    "mood": "foodie",
+    "budget": "splurge"
+   },
+   "a": {
+    "diet": "nonveg",
+    "cuisines": [
+     "south_indian",
+     "japanese",
+     "chinese",
+     "thai"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "games",
+     "cosy",
+     "fine_dining"
+    ],
+    "hobbies": [
+     "music",
+     "travel",
+     "art"
+    ],
+    "lat": 12.9305,
+    "lon": 77.5866
+   },
+   "b": {
+    "diet": "jain",
+    "cuisines": [
+     "cafe_bakery",
+     "mexican"
+    ],
+    "allergies": [],
+    "budget": "2500_5000",
+    "vibes": [
+     "quiet",
+     "rooftop",
+     "live_music"
+    ],
+    "hobbies": [
+     "trekking",
+     "travel",
+     "reading",
+     "photography",
+     "art"
+    ],
+    "lat": 12.9882,
+    "lon": 77.5669
+   },
+   "stops": [
+    {
+     "refId": "old-town-flower-market",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "banyan-grove-gardens",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "benne-dosa-mane",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     420,
+     465
+    ],
+    [
+     15,
+     480,
+     555
+    ],
+    [
+     15,
+     570,
+     645
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-16",
+    "start": "09:00",
+    "end": "14:00",
+    "mood": "artsy",
+    "budget": "easy"
+   },
+   "a": {
+    "diet": "jain",
+    "cuisines": [
+     "cafe_bakery"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "cosy"
+    ],
+    "hobbies": [
+     "travel"
+    ],
+    "lat": 12.97,
+    "lon": 77.59
+   },
+   "b": {
+    "diet": "veg",
+    "cuisines": [
+     "japanese",
+     "chinese"
+    ],
+    "allergies": [
+     "nuts"
+    ],
+    "budget": "lt1000",
+    "vibes": [
+     "outdoorsy",
+     "cosy",
+     "quiet"
+    ],
+    "hobbies": [
+     "music",
+     "movies",
+     "fitness"
+    ],
+    "lat": 12.9632,
+    "lon": 77.5602
+   },
+   "stops": [
+    {
+     "refId": "udupi-ruchi",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "old-town-flower-market",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "heritage-lanes-walk",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": 735
+    }
+   ],
+   "times": [
+    [
+     0,
+     540,
+     615
+    ],
+    [
+     15,
+     630,
+     675
+    ],
+    [
+     15,
+     735,
+     825
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-12",
+    "start": "10:00",
+    "end": "18:00",
+    "mood": "chill",
+    "budget": "comfy"
+   },
+   "a": {
+    "diet": "vegan",
+    "cuisines": [
+     "japanese"
+    ],
+    "allergies": [],
+    "budget": "2500_5000",
+    "vibes": [
+     "outdoorsy"
+    ],
+    "hobbies": [
+     "music",
+     "dancing"
+    ],
+    "lat": 13.0366,
+    "lon": 77.6488
+   },
+   "b": {
+    "diet": "veg",
+    "cuisines": [
+     "north_indian",
+     "japanese",
+     "chinese",
+     "south_indian"
+    ],
+    "allergies": [],
+    "budget": "gt5000",
+    "vibes": [
+     "fine_dining",
+     "outdoorsy"
+    ],
+    "hobbies": [
+     "gaming",
+     "cricket",
+     "trekking"
+    ],
+    "lat": 12.9426,
+    "lon": 77.6636
+   },
+   "stops": [
+    {
+     "refId": "paper-lantern-cafe",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "silver-oak-park",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "little-napoli",
+     "kind": "food",
+     "meal": "lunch",
+     "notBefore": null
+    },
+    {
+     "refId": "hilltop-sunset-point",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "filter-foam",
+     "kind": "food",
+     "meal": "coffee",
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     600,
+     675
+    ],
+    [
+     15,
+     690,
+     750
+    ],
+    [
+     20,
+     770,
+     845
+    ],
+    [
+     25,
+     870,
+     930
+    ],
+    [
+     50,
+     980,
+     1025
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-13",
+    "start": "11:00",
+    "end": "21:00",
+    "mood": "adventurous",
+    "budget": "splurge"
+   },
+   "a": {
+    "diet": "vegan",
+    "cuisines": [
+     "chinese"
+    ],
+    "allergies": [],
+    "budget": "gt5000",
+    "vibes": [
+     "quiet",
+     "rooftop"
+    ],
+    "hobbies": [
+     "music",
+     "dancing"
+    ],
+    "lat": null,
+    "lon": 77.5672
+   },
+   "b": {
+    "diet": "jain",
+    "cuisines": [
+     "south_indian",
+     "italian",
+     "mughlai"
+    ],
+    "allergies": [],
+    "budget": "gt5000",
+    "vibes": [
+     "cosy",
+     "rooftop"
+    ],
+    "hobbies": [
+     "gaming"
+    ],
+    "lat": 12.9503,
+    "lon": 77.6707
+   },
+   "stops": [
+    {
+     "refId": "kale-yeah",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "sprout-sage",
+     "kind": "food",
+     "meal": "lunch",
+     "notBefore": null
+    },
+    {
+     "refId": "rocky-ridge-bouldering",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "escape-room-42",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "saffron-silk",
+     "kind": "food",
+     "meal": "dinner",
+     "notBefore": 1155
+    }
+   ],
+   "times": [
+    [
+     0,
+     660,
+     735
+    ],
+    [
+     55,
+     790,
+     865
+    ],
+    [
+     15,
+     880,
+     970
+    ],
+    [
+     55,
+     1025,
+     1100
+    ],
+    [
+     40,
+     1155,
+     1245
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-14",
+    "start": "13:00",
+    "end": "20:00",
+    "mood": "foodie",
+    "budget": "easy"
+   },
+   "a": {
+    "diet": "veg",
+    "cuisines": [
+     "north_indian",
+     "italian",
+     "cafe_bakery"
+    ],
+    "allergies": [],
+    "budget": "lt1000",
+    "vibes": [
+     "fine_dining"
+    ],
+    "hobbies": [
+     "cricket"
+    ],
+    "lat": 12.9583,
+    "lon": 77.6252
+   },
+   "b": {
+    "diet": "nonveg",
+    "cuisines": [
+     "chinese",
+     "north_indian",
+     "healthy",
+     "south_indian"
+    ],
+    "allergies": [
+     "egg"
+    ],
+    "budget": "2500_5000",
+    "vibes": [
+     "rooftop",
+     "games",
+     "live_music"
+    ],
+    "hobbies": [
+     "photography",
+     "cooking",
+     "fitness",
+     "trekking"
+    ],
+    "lat": 13.0398,
+    "lon": 77.6678
+   },
+   "stops": [
+    {
+     "refId": "annapoorna-tiffins",
+     "kind": "food",
+     "meal": "lunch",
+     "notBefore": null
+    },
+    {
+     "refId": "strike-zone-bowling",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "thindi-street-food-lane",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": 1020
+    },
+    {
+     "refId": "pebble-lake-walk",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     780,
+     855
+    ],
+    [
+     30,
+     885,
+     960
+    ],
+    [
+     35,
+     1020,
+     1080
+    ],
+    [
+     50,
+     1130,
+     1175
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-16",
+    "start": "16:00",
+    "end": "23:00",
+    "mood": "artsy",
+    "budget": "comfy"
+   },
+   "a": {
+    "diet": "vegan",
+    "cuisines": [
+     "healthy",
+     "south_indian"
+    ],
+    "allergies": [
+     "egg"
+    ],
+    "budget": "gt5000",
+    "vibes": [
+     "outdoorsy",
+     "rooftop"
+    ],
+    "hobbies": [
+     "gaming",
+     "reading",
+     "photography"
+    ],
+    "lat": 12.97,
+    "lon": 77.59
+   },
+   "b": {
+    "diet": "nonveg",
+    "cuisines": [
+     "cafe_bakery",
+     "mughlai",
+     "chinese",
+     "japanese"
+    ],
+    "allergies": [],
+    "budget": "gt5000",
+    "vibes": [
+     "rooftop"
+    ],
+    "hobbies": [
+     "music",
+     "fitness"
+    ],
+    "lat": 12.9417,
+    "lon": 77.6978
+   },
+   "stops": [
+    {
+     "refId": "chapter-one-bookstore",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "indigo-wall-gallery",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "blue-note-listening-room",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "skyline-terrace-deck",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "box-cricket-arena",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     960,
+     1005
+    ],
+    [
+     15,
+     1020,
+     1080
+    ],
+    [
+     15,
+     1095,
+     1185
+    ],
+    [
+     25,
+     1210,
+     1270
+    ],
+    [
+     40,
+     1310,
+     1370
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-12",
+    "start": "10:00",
+    "end": "23:30",
+    "mood": "chill",
+    "budget": "splurge"
+   },
+   "a": {
+    "diet": "vegan",
+    "cuisines": [
+     "street_food",
+     "thai",
+     "mughlai",
+     "mexican"
+    ],
+    "allergies": [
+     "gluten"
+    ],
+    "budget": "lt1000",
+    "vibes": [
+     "rooftop",
+     "live_music"
+    ],
+    "hobbies": [
+     "dancing",
+     "fitness",
+     "reading"
+    ],
+    "lat": 12.9634,
+    "lon": 77.6166
+   },
+   "b": {
+    "diet": "nonveg",
+    "cuisines": [
+     "japanese"
+    ],
+    "allergies": [],
+    "budget": "2500_5000",
+    "vibes": [
+     "fine_dining"
+    ],
+    "hobbies": [
+     "photography",
+     "trekking",
+     "fitness",
+     "music",
+     "movies"
+    ],
+    "lat": 12.9734,
+    "lon": 77.6254
+   },
+   "stops": [
+    {
+     "refId": "paper-lantern-cafe",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "silver-oak-park",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "casa-calavera",
+     "kind": "food",
+     "meal": "lunch",
+     "notBefore": null
+    },
+    {
+     "refId": "city-heritage-museum",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "the-garden-courtyard",
+     "kind": "food",
+     "meal": "coffee",
+     "notBefore": null
+    },
+    {
+     "refId": "saffron-silk",
+     "kind": "food",
+     "meal": "dinner",
+     "notBefore": 1140
+    }
+   ],
+   "times": [
+    [
+     0,
+     600,
+     675
+    ],
+    [
+     15,
+     690,
+     750
+    ],
+    [
+     15,
+     765,
+     840
+    ],
+    [
+     10,
+     850,
+     940
+    ],
+    [
+     35,
+     975,
+     1020
+    ],
+    [
+     20,
+     1140,
+     1230
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-13",
+    "start": "07:00",
+    "end": "11:00",
+    "mood": "adventurous",
+    "budget": "easy"
+   },
+   "a": {
+    "diet": "veg",
+    "cuisines": [
+     "north_indian",
+     "continental"
+    ],
+    "allergies": [],
+    "budget": "gt5000",
+    "vibes": [
+     "quiet",
+     "cosy",
+     "fine_dining"
+    ],
+    "hobbies": [
+     "photography",
+     "gaming",
+     "trekking",
+     "fitness"
+    ],
+    "lat": 12.9605,
+    "lon": 77.6124
+   },
+   "b": {
+    "diet": "veg",
+    "cuisines": [
+     "south_indian",
+     "thai",
+     "north_indian",
+     "mexican"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "cosy",
+     "fine_dining",
+     "live_music"
+    ],
+    "hobbies": [
+     "trekking",
+     "movies"
+    ],
+    "lat": 12.97,
+    "lon": 77.59
+   },
+   "stops": [
+    {
+     "refId": "cantonment-cycle-trail",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "the-little-crumb",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": 540
+    }
+   ],
+   "times": [
+    [
+     0,
+     420,
+     510
+    ],
+    [
+     25,
+     540,
+     615
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-14",
+    "start": "09:00",
+    "end": "14:00",
+    "mood": "foodie",
+    "budget": "comfy"
+   },
+   "a": {
+    "diet": "jain",
+    "cuisines": [
+     "continental",
+     "chinese"
+    ],
+    "allergies": [],
+    "budget": "lt1000",
+    "vibes": [
+     "outdoorsy"
+    ],
+    "hobbies": [
+     "gaming",
+     "movies",
+     "cooking"
+    ],
+    "lat": 12.9139,
+    "lon": 77.6101
+   },
+   "b": {
+    "diet": "vegan",
+    "cuisines": [
+     "north_indian",
+     "healthy",
+     "mughlai"
+    ],
+    "allergies": [],
+    "budget": "gt5000",
+    "vibes": [
+     "live_music"
+    ],
+    "hobbies": [
+     "trekking",
+     "art"
+    ],
+    "lat": 12.9329,
+    "lon": 77.5994
+   },
+   "stops": [
+    {
+     "refId": "sprout-sage",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "sunday-makers-market",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     540,
+     615
+    ],
+    [
+     15,
+     630,
+     705
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-16",
+    "start": "10:00",
+    "end": "18:00",
+    "mood": "artsy",
+    "budget": "splurge"
+   },
+   "a": {
+    "diet": "nonveg",
+    "cuisines": [
+     "italian",
+     "cafe_bakery",
+     "continental",
+     "mughlai"
+    ],
+    "allergies": [
+     "gluten"
+    ],
+    "budget": "lt1000",
+    "vibes": [
+     "quiet"
+    ],
+    "hobbies": [
+     "movies",
+     "fitness"
+    ],
+    "lat": 12.97,
+    "lon": 77.59
+   },
+   "b": {
+    "diet": "vegan",
+    "cuisines": [
+     "mughlai",
+     "japanese"
+    ],
+    "allergies": [],
+    "budget": "lt1000",
+    "vibes": [
+     "rooftop",
+     "quiet",
+     "cosy"
+    ],
+    "hobbies": [
+     "reading",
+     "dancing"
+    ],
+    "lat": 12.9413,
+    "lon": null
+   },
+   "stops": [
+    {
+     "refId": "paper-lantern-cafe",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "chapter-one-bookstore",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "casa-calavera",
+     "kind": "food",
+     "meal": "lunch",
+     "notBefore": null
+    },
+    {
+     "refId": "city-heritage-museum",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "monsoon-arts-collective",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     600,
+     675
+    ],
+    [
+     15,
+     690,
+     735
+    ],
+    [
+     15,
+     750,
+     825
+    ],
+    [
+     10,
+     835,
+     925
+    ],
+    [
+     35,
+     960,
+     1020
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-12",
+    "start": "11:00",
+    "end": "21:00",
+    "mood": "chill",
+    "budget": "easy"
+   },
+   "a": {
+    "diet": "vegan",
+    "cuisines": [
+     "healthy",
+     "italian",
+     "south_indian",
+     "mexican"
+    ],
+    "allergies": [],
+    "budget": "2500_5000",
+    "vibes": [
+     "rooftop"
+    ],
+    "hobbies": [
+     "cricket",
+     "gaming",
+     "reading",
+     "movies",
+     "art"
+    ],
+    "lat": 12.97,
+    "lon": 77.59
+   },
+   "b": {
+    "diet": "veg",
+    "cuisines": [
+     "continental",
+     "south_indian",
+     "thai"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "live_music",
+     "games"
+    ],
+    "hobbies": [
+     "music",
+     "reading",
+     "gaming",
+     "fitness"
+    ],
+    "lat": 12.9153,
+    "lon": 77.5656
+   },
+   "stops": [
+    {
+     "refId": "filter-foam",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "dice-dragons-board-game-cafe",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "paper-lantern-craft-corner",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "heritage-lanes-walk",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "chapter-one-bookstore",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     660,
+     735
+    ],
+    [
+     15,
+     750,
+     840
+    ],
+    [
+     15,
+     855,
+     945
+    ],
+    [
+     20,
+     965,
+     1055
+    ],
+    [
+     35,
+     1090,
+     1135
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-13",
+    "start": "13:00",
+    "end": "20:00",
+    "mood": "adventurous",
+    "budget": "comfy"
+   },
+   "a": {
+    "diet": "nonveg",
+    "cuisines": [
+     "north_indian",
+     "cafe_bakery",
+     "continental",
+     "mughlai"
+    ],
+    "allergies": [],
+    "budget": "gt5000",
+    "vibes": [
+     "quiet"
+    ],
+    "hobbies": [
+     "gaming"
+    ],
+    "lat": null,
+    "lon": 77.59
+   },
+   "b": {
+    "diet": "nonveg",
+    "cuisines": [
+     "chinese",
+     "italian",
+     "mexican"
+    ],
+    "allergies": [
+     "egg"
+    ],
+    "budget": "2500_5000",
+    "vibes": [
+     "live_music",
+     "cosy"
+    ],
+    "hobbies": [
+     "trekking",
+     "music",
+     "reading",
+     "fitness",
+     "cricket"
+    ],
+    "lat": 13.0046,
+    "lon": 77.7297
+   },
+   "stops": [
+    {
+     "refId": "sprout-sage",
+     "kind": "food",
+     "meal": "lunch",
+     "notBefore": null
+    },
+    {
+     "refId": "rocky-ridge-bouldering",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "salsa-basics-hour",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "strike-zone-bowling",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     780,
+     855
+    ],
+    [
+     15,
+     870,
+     960
+    ],
+    [
+     60,
+     1020,
+     1080
+    ],
+    [
+     20,
+     1100,
+     1175
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-14",
+    "start": "16:00",
+    "end": "23:00",
+    "mood": "foodie",
+    "budget": "splurge"
+   },
+   "a": {
+    "diet": "vegan",
+    "cuisines": [
+     "street_food",
+     "japanese",
+     "healthy",
+     "north_indian"
+    ],
+    "allergies": [],
+    "budget": "2500_5000",
+    "vibes": [
+     "games",
+     "rooftop",
+     "outdoorsy"
+    ],
+    "hobbies": [
+     "cooking",
+     "cricket"
+    ],
+    "lat": 12.9541,
+    "lon": 77.6002
+   },
+   "b": {
+    "diet": "egg",
+    "cuisines": [
+     "continental",
+     "south_indian"
+    ],
+    "allergies": [],
+    "budget": "gt5000",
+    "vibes": [
+     "outdoorsy",
+     "live_music",
+     "rooftop"
+    ],
+    "hobbies": [
+     "music",
+     "cricket",
+     "movies",
+     "trekking"
+    ],
+    "lat": 12.9717,
+    "lon": 77.6283
+   },
+   "stops": [
+    {
+     "refId": "paper-lantern-cafe",
+     "kind": "food",
+     "meal": "coffee",
+     "notBefore": null
+    },
+    {
+     "refId": "thindi-street-food-lane",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "box-cricket-arena",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "sakura-table",
+     "kind": "food",
+     "meal": "dinner",
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     960,
+     1005
+    ],
+    [
+     35,
+     1040,
+     1100
+    ],
+    [
+     35,
+     1135,
+     1195
+    ],
+    [
+     15,
+     1210,
+     1300
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-16",
+    "start": "10:00",
+    "end": "23:30",
+    "mood": "artsy",
+    "budget": "easy"
+   },
+   "a": {
+    "diet": "egg",
+    "cuisines": [
+     "japanese",
+     "mexican",
+     "mughlai",
+     "thai"
+    ],
+    "allergies": [],
+    "budget": "lt1000",
+    "vibes": [
+     "live_music",
+     "games"
+    ],
+    "hobbies": [
+     "movies",
+     "cooking",
+     "cricket",
+     "dancing",
+     "fitness"
+    ],
+    "lat": 13.0361,
+    "lon": 77.5846
+   },
+   "b": {
+    "diet": "egg",
+    "cuisines": [
+     "south_indian",
+     "continental",
+     "chinese"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "games",
+     "cosy",
+     "quiet"
+    ],
+    "hobbies": [
+     "music"
+    ],
+    "lat": null,
+    "lon": 77.7315
+   },
+   "stops": [
+    {
+     "refId": "the-little-crumb",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "city-heritage-museum",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "benne-dosa-mane",
+     "kind": "food",
+     "meal": "lunch",
+     "notBefore": null
+    },
+    {
+     "refId": "heritage-lanes-walk",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "open-air-amphitheatre",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "chapter-one-bookstore",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     600,
+     675
+    ],
+    [
+     15,
+     690,
+     780
+    ],
+    [
+     30,
+     810,
+     885
+    ],
+    [
+     20,
+     905,
+     995
+    ],
+    [
+     35,
+     1030,
+     1120
+    ],
+    [
+     30,
+     1150,
+     1195
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-12",
+    "start": "07:00",
+    "end": "11:00",
+    "mood": "chill",
+    "budget": "comfy"
+   },
+   "a": {
+    "diet": "nonveg",
+    "cuisines": [
+     "south_indian",
+     "north_indian"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "live_music"
+    ],
+    "hobbies": [
+     "travel",
+     "gaming",
+     "dancing",
+     "movies",
+     "reading"
+    ],
+    "lat": 12.9628,
+    "lon": 77.6248
+   },
+   "b": {
+    "diet": "egg",
+    "cuisines": [
+     "mughlai"
+    ],
+    "allergies": [],
+    "budget": "lt1000",
+    "vibes": [
+     "fine_dining",
+     "games",
+     "rooftop"
+    ],
+    "hobbies": [
+     "cooking"
+    ],
+    "lat": 12.9305,
+    "lon": 77.6237
+   },
+   "stops": [
+    {
+     "refId": "silver-oak-park",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "hilltop-sunset-point",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "bean-bloom",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     420,
+     480
+    ],
+    [
+     25,
+     505,
+     565
+    ],
+    [
+     20,
+     585,
+     660
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-13",
+    "start": "09:00",
+    "end": "14:00",
+    "mood": "adventurous",
+    "budget": "splurge"
+   },
+   "a": {
+    "diet": "vegan",
+    "cuisines": [
+     "south_indian",
+     "continental",
+     "healthy",
+     "cafe_bakery"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "outdoorsy",
+     "cosy",
+     "rooftop"
+    ],
+    "hobbies": [
+     "cricket",
+     "movies",
+     "art",
+     "trekking"
+    ],
+    "lat": 12.9109,
+    "lon": 77.5563
+   },
+   "b": {
+    "diet": "jain",
+    "cuisines": [
+     "continental",
+     "healthy",
+     "north_indian"
+    ],
+    "allergies": [],
+    "budget": "2500_5000",
+    "vibes": [
+     "rooftop",
+     "quiet",
+     "fine_dining"
+    ],
+    "hobbies": [
+     "reading",
+     "art"
+    ],
+    "lat": 12.97,
+    "lon": 77.59
+   },
+   "stops": [
+    {
+     "refId": "kale-yeah",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "box-cricket-arena",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "hilltop-sunset-point",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": 770
+    }
+   ],
+   "times": [
+    [
+     0,
+     540,
+     615
+    ],
+    [
+     25,
+     640,
+     700
+    ],
+    [
+     55,
+     770,
+     830
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-14",
+    "start": "10:00",
+    "end": "18:00",
+    "mood": "foodie",
+    "budget": "easy"
+   },
+   "a": {
+    "diet": "vegan",
+    "cuisines": [
+     "street_food",
+     "north_indian"
+    ],
+    "allergies": [
+     "dairy"
+    ],
+    "budget": "gt5000",
+    "vibes": [
+     "outdoorsy"
+    ],
+    "hobbies": [
+     "cooking",
+     "photography",
+     "travel",
+     "dancing",
+     "cricket"
+    ],
+    "lat": 12.9569,
+    "lon": 77.7266
+   },
+   "b": {
+    "diet": "egg",
+    "cuisines": [
+     "street_food",
+     "north_indian",
+     "japanese"
+    ],
+    "allergies": [],
+    "budget": "gt5000",
+    "vibes": [
+     "fine_dining"
+    ],
+    "hobbies": [
+     "cricket",
+     "travel",
+     "fitness",
+     "art",
+     "dancing"
+    ],
+    "lat": 12.9152,
+    "lon": 77.6481
+   },
+   "stops": [
+    {
+     "refId": "filter-foam",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "old-town-flower-market",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "banyan-grove-gardens",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "heritage-lanes-walk",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "kingfisher-lake-promenade",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     600,
+     675
+    ],
+    [
+     20,
+     695,
+     740
+    ],
+    [
+     15,
+     755,
+     830
+    ],
+    [
+     15,
+     845,
+     935
+    ],
+    [
+     55,
+     990,
+     1050
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-16",
+    "start": "11:00",
+    "end": "21:00",
+    "mood": "artsy",
+    "budget": "comfy"
+   },
+   "a": {
+    "diet": "vegan",
+    "cuisines": [
+     "south_indian",
+     "street_food",
+     "mughlai"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "outdoorsy"
+    ],
+    "hobbies": [
+     "trekking"
+    ],
+    "lat": 12.956,
+    "lon": 77.6536
+   },
+   "b": {
+    "diet": "nonveg",
+    "cuisines": [
+     "chinese",
+     "mexican",
+     "mughlai",
+     "continental"
+    ],
+    "allergies": [],
+    "budget": "2500_5000",
+    "vibes": [
+     "outdoorsy",
+     "quiet"
+    ],
+    "hobbies": [
+     "reading",
+     "cricket"
+    ],
+    "lat": 12.977,
+    "lon": 77.6754
+   },
+   "stops": [
+    {
+     "refId": "paper-lantern-cafe",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "little-napoli",
+     "kind": "food",
+     "meal": "lunch",
+     "notBefore": null
+    },
+    {
+     "refId": "chapter-one-bookstore",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "city-heritage-museum",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "filter-foam",
+     "kind": "food",
+     "meal": "coffee",
+     "notBefore": null
+    },
+    {
+     "refId": "bougainvillea-cafe",
+     "kind": "food",
+     "meal": "dinner",
+     "notBefore": 1140
+    }
+   ],
+   "times": [
+    [
+     0,
+     660,
+     735
+    ],
+    [
+     20,
+     755,
+     830
+    ],
+    [
+     20,
+     850,
+     895
+    ],
+    [
+     15,
+     910,
+     1000
+    ],
+    [
+     35,
+     1035,
+     1080
+    ],
+    [
+     15,
+     1140,
+     1230
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-12",
+    "start": "13:00",
+    "end": "20:00",
+    "mood": "chill",
+    "budget": "splurge"
+   },
+   "a": {
+    "diet": "vegan",
+    "cuisines": [
+     "japanese",
+     "continental"
+    ],
+    "allergies": [
+     "dairy"
+    ],
+    "budget": "2500_5000",
+    "vibes": [
+     "live_music",
+     "cosy"
+    ],
+    "hobbies": [
+     "photography",
+     "cricket",
+     "reading",
+     "dancing"
+    ],
+    "lat": 13.0069,
+    "lon": null
+   },
+   "b": {
+    "diet": "veg",
+    "cuisines": [
+     "cafe_bakery",
+     "street_food",
+     "north_indian",
+     "south_indian"
+    ],
+    "allergies": [],
+    "budget": "lt1000",
+    "vibes": [
+     "rooftop"
+    ],
+    "hobbies": [
+     "movies",
+     "travel",
+     "fitness",
+     "music"
+    ],
+    "lat": 13.0089,
+    "lon": 77.6523
+   },
+   "stops": [
+    {
+     "refId": "sprout-sage",
+     "kind": "food",
+     "meal": "lunch",
+     "notBefore": null
+    },
+    {
+     "refId": "sunday-makers-market",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "skyline-terrace-deck",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "blue-note-listening-room",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     780,
+     855
+    ],
+    [
+     15,
+     870,
+     945
+    ],
+    [
+     55,
+     1000,
+     1060
+    ],
+    [
+     25,
+     1085,
+     1175
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-13",
+    "start": "16:00",
+    "end": "23:00",
+    "mood": "adventurous",
+    "budget": "easy"
+   },
+   "a": {
+    "diet": "vegan",
+    "cuisines": [
+     "chinese",
+     "thai"
+    ],
+    "allergies": [],
+    "budget": "gt5000",
+    "vibes": [
+     "outdoorsy"
+    ],
+    "hobbies": [
+     "dancing",
+     "photography",
+     "fitness"
+    ],
+    "lat": 12.9453,
+    "lon": null
+   },
+   "b": {
+    "diet": "egg",
+    "cuisines": [
+     "cafe_bakery",
+     "italian",
+     "continental"
+    ],
+    "allergies": [],
+    "budget": "2500_5000",
+    "vibes": [
+     "games"
+    ],
+    "hobbies": [
+     "reading",
+     "trekking",
+     "cooking",
+     "gaming",
+     "music"
+    ],
+    "lat": 12.97,
+    "lon": 77.59
+   },
+   "stops": [
+    {
+     "refId": "escape-room-42",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "hilltop-sunset-point",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "open-air-amphitheatre",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     960,
+     1035
+    ],
+    [
+     40,
+     1075,
+     1135
+    ],
+    [
+     20,
+     1155,
+     1245
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-14",
+    "start": "10:00",
+    "end": "23:30",
+    "mood": "foodie",
+    "budget": "comfy"
+   },
+   "a": {
+    "diet": "vegan",
+    "cuisines": [
+     "mexican",
+     "street_food",
+     "italian"
+    ],
+    "allergies": [],
+    "budget": "lt1000",
+    "vibes": [
+     "rooftop",
+     "games"
+    ],
+    "hobbies": [
+     "cricket",
+     "reading",
+     "movies",
+     "photography",
+     "dancing"
+    ],
+    "lat": 13.0033,
+    "lon": 77.6243
+   },
+   "b": {
+    "diet": "veg",
+    "cuisines": [
+     "mughlai"
+    ],
+    "allergies": [
+     "soy"
+    ],
+    "budget": "gt5000",
+    "vibes": [
+     "outdoorsy",
+     "live_music"
+    ],
+    "hobbies": [
+     "travel"
+    ],
+    "lat": 13.03,
+    "lon": 77.7291
+   },
+   "stops": [
+    {
+     "refId": "sprout-sage",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "sunday-makers-market",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "escape-room-42",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "silver-oak-park",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "thindi-street-food-lane",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "open-air-amphitheatre",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": 1145
+    }
+   ],
+   "times": [
+    [
+     0,
+     600,
+     675
+    ],
+    [
+     15,
+     690,
+     765
+    ],
+    [
+     60,
+     825,
+     900
+    ],
+    [
+     30,
+     930,
+     990
+    ],
+    [
+     30,
+     1020,
+     1080
+    ],
+    [
+     35,
+     1145,
+     1235
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-16",
+    "start": "07:00",
+    "end": "11:00",
+    "mood": "artsy",
+    "budget": "splurge"
+   },
+   "a": {
+    "diet": "veg",
+    "cuisines": [
+     "mexican"
+    ],
+    "allergies": [],
+    "budget": "lt1000",
+    "vibes": [
+     "live_music",
+     "outdoorsy",
+     "rooftop"
+    ],
+    "hobbies": [
+     "dancing",
+     "movies",
+     "cricket",
+     "travel"
+    ],
+    "lat": 12.97,
+    "lon": 77.59
+   },
+   "b": {
+    "diet": "egg",
+    "cuisines": [
+     "japanese",
+     "south_indian"
+    ],
+    "allergies": [
+     "dairy"
+    ],
+    "budget": "2500_5000",
+    "vibes": [
+     "games",
+     "live_music"
+    ],
+    "hobbies": [
+     "reading"
+    ],
+    "lat": 12.9189,
+    "lon": 77.7373
+   },
+   "stops": [
+    {
+     "refId": "heritage-lanes-walk",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "filter-foam",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": 540
+    }
+   ],
+   "times": [
+    [
+     0,
+     420,
+     510
+    ],
+    [
+     25,
+     540,
+     615
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-12",
+    "start": "09:00",
+    "end": "14:00",
+    "mood": "chill",
+    "budget": "easy"
+   },
+   "a": {
+    "diet": "jain",
+    "cuisines": [
+     "mughlai",
+     "street_food",
+     "north_indian",
+     "mexican"
+    ],
+    "allergies": [
+     "nuts"
+    ],
+    "budget": "gt5000",
+    "vibes": [
+     "rooftop"
+    ],
+    "hobbies": [
+     "reading",
+     "music"
+    ],
+    "lat": null,
+    "lon": 77.6388
+   },
+   "b": {
+    "diet": "jain",
+    "cuisines": [
+     "mexican",
+     "street_food",
+     "thai",
+     "chinese"
+    ],
+    "allergies": [
+     "egg"
+    ],
+    "budget": "lt1000",
+    "vibes": [
+     "games",
+     "quiet",
+     "outdoorsy"
+    ],
+    "hobbies": [
+     "art"
+    ],
+    "lat": 12.9199,
+    "lon": 77.5899
+   },
+   "stops": [
+    {
+     "refId": "udupi-ruchi",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "heritage-lanes-walk",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "dice-dragons-board-game-cafe",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     540,
+     615
+    ],
+    [
+     15,
+     630,
+     720
+    ],
+    [
+     20,
+     740,
+     830
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-13",
+    "start": "10:00",
+    "end": "18:00",
+    "mood": "adventurous",
+    "budget": "comfy"
+   },
+   "a": {
+    "diet": "egg",
+    "cuisines": [
+     "chinese"
+    ],
+    "allergies": [],
+    "budget": "lt1000",
+    "vibes": [
+     "live_music"
+    ],
+    "hobbies": [
+     "cricket",
+     "reading",
+     "movies"
+    ],
+    "lat": 13.0038,
+    "lon": 77.6405
+   },
+   "b": {
+    "diet": "nonveg",
+    "cuisines": [
+     "south_indian",
+     "thai"
+    ],
+    "allergies": [
+     "gluten"
+    ],
+    "budget": "1000_2500",
+    "vibes": [
+     "rooftop",
+     "games",
+     "live_music"
+    ],
+    "hobbies": [
+     "art",
+     "cooking"
+    ],
+    "lat": 13.0284,
+    "lon": 77.7444
+   },
+   "stops": [
+    {
+     "refId": "morning-ritual-cafe",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "rocky-ridge-bouldering",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "sprout-sage",
+     "kind": "food",
+     "meal": "lunch",
+     "notBefore": null
+    },
+    {
+     "refId": "sunday-makers-market",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "salsa-basics-hour",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     600,
+     675
+    ],
+    [
+     15,
+     690,
+     780
+    ],
+    [
+     15,
+     795,
+     870
+    ],
+    [
+     15,
+     885,
+     960
+    ],
+    [
+     60,
+     1020,
+     1080
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-14",
+    "start": "11:00",
+    "end": "21:00",
+    "mood": "foodie",
+    "budget": "splurge"
+   },
+   "a": {
+    "diet": "jain",
+    "cuisines": [
+     "japanese",
+     "thai",
+     "north_indian",
+     "mexican"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "live_music",
+     "rooftop",
+     "quiet"
+    ],
+    "hobbies": [
+     "dancing",
+     "music",
+     "cricket",
+     "travel",
+     "photography"
+    ],
+    "lat": null,
+    "lon": 77.7463
+   },
+   "b": {
+    "diet": "veg",
+    "cuisines": [
+     "north_indian"
+    ],
+    "allergies": [
+     "egg"
+    ],
+    "budget": "lt1000",
+    "vibes": [
+     "cosy",
+     "fine_dining",
+     "games"
+    ],
+    "hobbies": [
+     "dancing"
+    ],
+    "lat": 12.9227,
+    "lon": 77.7455
+   },
+   "stops": [
+    {
+     "refId": "sprout-sage",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "kale-yeah",
+     "kind": "food",
+     "meal": "lunch",
+     "notBefore": null
+    },
+    {
+     "refId": "little-spice-cooking-class",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "thindi-street-food-lane",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "maison-ivy",
+     "kind": "food",
+     "meal": "dinner",
+     "notBefore": 1140
+    }
+   ],
+   "times": [
+    [
+     0,
+     660,
+     735
+    ],
+    [
+     55,
+     790,
+     865
+    ],
+    [
+     25,
+     890,
+     1010
+    ],
+    [
+     40,
+     1050,
+     1110
+    ],
+    [
+     20,
+     1140,
+     1230
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-16",
+    "start": "13:00",
+    "end": "20:00",
+    "mood": "artsy",
+    "budget": "easy"
+   },
+   "a": {
+    "diet": "vegan",
+    "cuisines": [
+     "mughlai"
+    ],
+    "allergies": [],
+    "budget": "lt1000",
+    "vibes": [
+     "cosy"
+    ],
+    "hobbies": [
+     "trekking"
+    ],
+    "lat": 12.9747,
+    "lon": 77.6828
+   },
+   "b": {
+    "diet": "egg",
+    "cuisines": [
+     "italian",
+     "healthy",
+     "continental"
+    ],
+    "allergies": [],
+    "budget": "2500_5000",
+    "vibes": [
+     "live_music",
+     "cosy"
+    ],
+    "hobbies": [
+     "cooking",
+     "dancing",
+     "photography"
+    ],
+    "lat": 12.97,
+    "lon": 77.59
+   },
+   "stops": [
+    {
+     "refId": "clay-kiln-studio",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "indigo-wall-gallery",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "chapter-one-bookstore",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "skyline-terrace-deck",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     780,
+     900
+    ],
+    [
+     25,
+     925,
+     985
+    ],
+    [
+     15,
+     1000,
+     1045
+    ],
+    [
+     25,
+     1070,
+     1130
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-12",
+    "start": "16:00",
+    "end": "23:00",
+    "mood": "chill",
+    "budget": "comfy"
+   },
+   "a": {
+    "diet": "jain",
+    "cuisines": [
+     "italian"
+    ],
+    "allergies": [],
+    "budget": "lt1000",
+    "vibes": [
+     "outdoorsy",
+     "rooftop",
+     "cosy"
+    ],
+    "hobbies": [
+     "movies",
+     "travel",
+     "art",
+     "reading",
+     "fitness"
+    ],
+    "lat": 13.0105,
+    "lon": 77.5562
+   },
+   "b": {
+    "diet": "nonveg",
+    "cuisines": [
+     "south_indian",
+     "japanese",
+     "street_food",
+     "cafe_bakery"
+    ],
+    "allergies": [],
+    "budget": "2500_5000",
+    "vibes": [
+     "rooftop",
+     "live_music",
+     "games"
+    ],
+    "hobbies": [
+     "gaming",
+     "travel"
+    ],
+    "lat": 12.97,
+    "lon": 77.59
+   },
+   "stops": [
+    {
+     "refId": "banyan-grove-gardens",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "hilltop-sunset-point",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "the-spice-route-house",
+     "kind": "food",
+     "meal": "dinner",
+     "notBefore": null
+    },
+    {
+     "refId": "dice-dragons-board-game-cafe",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     960,
+     1035
+    ],
+    [
+     40,
+     1075,
+     1135
+    ],
+    [
+     20,
+     1155,
+     1245
+    ],
+    [
+     40,
+     1285,
+     1375
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-13",
+    "start": "10:00",
+    "end": "23:30",
+    "mood": "adventurous",
+    "budget": "splurge"
+   },
+   "a": {
+    "diet": "jain",
+    "cuisines": [
+     "cafe_bakery"
+    ],
+    "allergies": [],
+    "budget": "lt1000",
+    "vibes": [
+     "quiet",
+     "fine_dining"
+    ],
+    "hobbies": [
+     "art"
+    ],
+    "lat": 12.97,
+    "lon": null
+   },
+   "b": {
+    "diet": "jain",
+    "cuisines": [
+     "continental",
+     "cafe_bakery"
+    ],
+    "allergies": [],
+    "budget": "gt5000",
+    "vibes": [
+     "outdoorsy"
+    ],
+    "hobbies": [
+     "cricket",
+     "dancing",
+     "reading",
+     "cooking",
+     "photography"
+    ],
+    "lat": 12.9368,
+    "lon": 77.7302
+   },
+   "stops": [
+    {
+     "refId": "sprout-sage",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "rocky-ridge-bouldering",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "kale-yeah",
+     "kind": "food",
+     "meal": "lunch",
+     "notBefore": null
+    },
+    {
+     "refId": "butterfly-garden-trail",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "box-cricket-arena",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "aurum",
+     "kind": "food",
+     "meal": "dinner",
+     "notBefore": 1140
+    }
+   ],
+   "times": [
+    [
+     0,
+     600,
+     675
+    ],
+    [
+     15,
+     690,
+     780
+    ],
+    [
+     55,
+     835,
+     910
+    ],
+    [
+     40,
+     950,
+     1010
+    ],
+    [
+     25,
+     1035,
+     1095
+    ],
+    [
+     25,
+     1140,
+     1230
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-14",
+    "start": "07:00",
+    "end": "11:00",
+    "mood": "foodie",
+    "budget": "easy"
+   },
+   "a": {
+    "diet": "vegan",
+    "cuisines": [
+     "healthy",
+     "chinese",
+     "mexican",
+     "mughlai"
+    ],
+    "allergies": [
+     "seafood"
+    ],
+    "budget": "1000_2500",
+    "vibes": [
+     "rooftop",
+     "live_music",
+     "fine_dining"
+    ],
+    "hobbies": [
+     "travel",
+     "cricket",
+     "fitness",
+     "cooking",
+     "photography"
+    ],
+    "lat": 12.9775,
+    "lon": 77.6147
+   },
+   "b": {
+    "diet": "veg",
+    "cuisines": [
+     "cafe_bakery",
+     "south_indian"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "games"
+    ],
+    "hobbies": [
+     "cricket",
+     "movies",
+     "art"
+    ],
+    "lat": 12.97,
+    "lon": 77.59
+   },
+   "stops": [
+    {
+     "refId": "old-town-flower-market",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "box-cricket-arena",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "pebble-lake-walk",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     420,
+     465
+    ],
+    [
+     35,
+     500,
+     560
+    ],
+    [
+     25,
+     585,
+     630
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-16",
+    "start": "09:00",
+    "end": "14:00",
+    "mood": "artsy",
+    "budget": "comfy"
+   },
+   "a": {
+    "diet": "vegan",
+    "cuisines": [
+     "north_indian"
+    ],
+    "allergies": [],
+    "budget": "gt5000",
+    "vibes": [
+     "rooftop",
+     "outdoorsy",
+     "live_music"
+    ],
+    "hobbies": [
+     "reading",
+     "travel",
+     "movies",
+     "art"
+    ],
+    "lat": null,
+    "lon": 77.727
+   },
+   "b": {
+    "diet": "vegan",
+    "cuisines": [
+     "cafe_bakery",
+     "healthy"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "rooftop",
+     "fine_dining",
+     "cosy"
+    ],
+    "hobbies": [
+     "art",
+     "cooking",
+     "movies",
+     "music"
+    ],
+    "lat": 12.9982,
+    "lon": 77.6675
+   },
+   "stops": [
+    {
+     "refId": "paper-lantern-cafe",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "chapter-one-bookstore",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "indigo-wall-gallery",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "silver-oak-park",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     540,
+     615
+    ],
+    [
+     15,
+     630,
+     675
+    ],
+    [
+     15,
+     690,
+     750
+    ],
+    [
+     15,
+     765,
+     825
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-12",
+    "start": "10:00",
+    "end": "18:00",
+    "mood": "chill",
+    "budget": "splurge"
+   },
+   "a": {
+    "diet": "vegan",
+    "cuisines": [
+     "japanese",
+     "north_indian",
+     "mexican",
+     "continental"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "live_music",
+     "cosy",
+     "quiet"
+    ],
+    "hobbies": [
+     "music",
+     "reading",
+     "movies",
+     "photography"
+    ],
+    "lat": 12.9998,
+    "lon": 77.5813
+   },
+   "b": {
+    "diet": "jain",
+    "cuisines": [
+     "thai",
+     "mughlai",
+     "japanese",
+     "healthy"
+    ],
+    "allergies": [
+     "gluten"
+    ],
+    "budget": "2500_5000",
+    "vibes": [
+     "fine_dining",
+     "quiet"
+    ],
+    "hobbies": [
+     "trekking",
+     "travel"
+    ],
+    "lat": 12.928,
+    "lon": 77.6196
+   },
+   "stops": [
+    {
+     "refId": "kale-yeah",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "pebble-lake-walk",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "sprout-sage",
+     "kind": "food",
+     "meal": "lunch",
+     "notBefore": null
+    },
+    {
+     "refId": "sunday-makers-market",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "skyline-terrace-deck",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     600,
+     675
+    ],
+    [
+     15,
+     690,
+     735
+    ],
+    [
+     60,
+     795,
+     870
+    ],
+    [
+     15,
+     885,
+     960
+    ],
+    [
+     55,
+     1015,
+     1075
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-13",
+    "start": "11:00",
+    "end": "21:00",
+    "mood": "adventurous",
+    "budget": "easy"
+   },
+   "a": {
+    "diet": "jain",
+    "cuisines": [
+     "cafe_bakery",
+     "north_indian",
+     "chinese"
+    ],
+    "allergies": [],
+    "budget": "gt5000",
+    "vibes": [
+     "cosy"
+    ],
+    "hobbies": [
+     "art"
+    ],
+    "lat": 12.97,
+    "lon": 77.59
+   },
+   "b": {
+    "diet": "nonveg",
+    "cuisines": [
+     "thai",
+     "mughlai",
+     "continental",
+     "japanese"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "games"
+    ],
+    "hobbies": [
+     "gaming",
+     "trekking"
+    ],
+    "lat": 12.9812,
+    "lon": 77.5719
+   },
+   "stops": [
+    {
+     "refId": "benne-dosa-mane",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "udupi-ruchi",
+     "kind": "food",
+     "meal": "lunch",
+     "notBefore": null
+    },
+    {
+     "refId": "strike-zone-bowling",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "butterfly-garden-trail",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "hilltop-sunset-point",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "chapter-one-bookstore",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     660,
+     735
+    ],
+    [
+     20,
+     755,
+     830
+    ],
+    [
+     35,
+     865,
+     940
+    ],
+    [
+     30,
+     970,
+     1030
+    ],
+    [
+     55,
+     1085,
+     1145
+    ],
+    [
+     30,
+     1175,
+     1220
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-14",
+    "start": "13:00",
+    "end": "20:00",
+    "mood": "foodie",
+    "budget": "comfy"
+   },
+   "a": {
+    "diet": "vegan",
+    "cuisines": [
+     "chinese",
+     "thai",
+     "street_food",
+     "japanese"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "fine_dining",
+     "quiet"
+    ],
+    "hobbies": [
+     "art",
+     "trekking",
+     "travel"
+    ],
+    "lat": 12.9494,
+    "lon": 77.6778
+   },
+   "b": {
+    "diet": "nonveg",
+    "cuisines": [
+     "japanese",
+     "continental",
+     "mexican",
+     "south_indian"
+    ],
+    "allergies": [],
+    "budget": "2500_5000",
+    "vibes": [
+     "live_music"
+    ],
+    "hobbies": [
+     "reading",
+     "music",
+     "dancing",
+     "cooking"
+    ],
+    "lat": 12.9501,
+    "lon": 77.6809
+   },
+   "stops": [
+    {
+     "refId": "kale-yeah",
+     "kind": "food",
+     "meal": "lunch",
+     "notBefore": null
+    },
+    {
+     "refId": "little-spice-cooking-class",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "filter-foam",
+     "kind": "food",
+     "meal": "coffee",
+     "notBefore": null
+    },
+    {
+     "refId": "thindi-street-food-lane",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     780,
+     855
+    ],
+    [
+     25,
+     880,
+     1000
+    ],
+    [
+     30,
+     1030,
+     1075
+    ],
+    [
+     25,
+     1100,
+     1160
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-16",
+    "start": "16:00",
+    "end": "23:00",
+    "mood": "artsy",
+    "budget": "splurge"
+   },
+   "a": {
+    "diet": "veg",
+    "cuisines": [
+     "south_indian",
+     "cafe_bakery"
+    ],
+    "allergies": [],
+    "budget": "lt1000",
+    "vibes": [
+     "rooftop",
+     "games",
+     "fine_dining"
+    ],
+    "hobbies": [
+     "cooking",
+     "travel",
+     "fitness",
+     "art"
+    ],
+    "lat": 12.9886,
+    "lon": 77.553
+   },
+   "b": {
+    "diet": "jain",
+    "cuisines": [
+     "mughlai",
+     "japanese",
+     "healthy"
+    ],
+    "allergies": [],
+    "budget": "gt5000",
+    "vibes": [
+     "cosy",
+     "outdoorsy",
+     "games"
+    ],
+    "hobbies": [
+     "art",
+     "fitness",
+     "travel"
+    ],
+    "lat": 12.9852,
+    "lon": 77.7063
+   },
+   "stops": [
+    {
+     "refId": "green-bowl-co",
+     "kind": "food",
+     "meal": "coffee",
+     "notBefore": null
+    },
+    {
+     "refId": "open-air-amphitheatre",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "the-spice-route-house",
+     "kind": "food",
+     "meal": "dinner",
+     "notBefore": null
+    },
+    {
+     "refId": "thindi-street-food-lane",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     960,
+     1005
+    ],
+    [
+     30,
+     1035,
+     1125
+    ],
+    [
+     15,
+     1140,
+     1230
+    ],
+    [
+     35,
+     1265,
+     1325
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-12",
+    "start": "10:00",
+    "end": "23:30",
+    "mood": "chill",
+    "budget": "easy"
+   },
+   "a": {
+    "diet": "egg",
+    "cuisines": [
+     "street_food",
+     "thai",
+     "mexican",
+     "north_indian"
+    ],
+    "allergies": [],
+    "budget": "2500_5000",
+    "vibes": [
+     "fine_dining",
+     "outdoorsy"
+    ],
+    "hobbies": [
+     "trekking",
+     "movies",
+     "gaming",
+     "cooking"
+    ],
+    "lat": 13.0268,
+    "lon": 77.6901
+   },
+   "b": {
+    "diet": "veg",
+    "cuisines": [
+     "mexican"
+    ],
+    "allergies": [
+     "egg"
+    ],
+    "budget": "2500_5000",
+    "vibes": [
+     "outdoorsy"
+    ],
+    "hobbies": [
+     "gaming",
+     "travel",
+     "reading",
+     "fitness"
+    ],
+    "lat": 12.9253,
+    "lon": 77.6221
+   },
+   "stops": [
+    {
+     "refId": "udupi-ruchi",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "dice-dragons-board-game-cafe",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": 720
+    },
+    {
+     "refId": "benne-dosa-mane",
+     "kind": "food",
+     "meal": "lunch",
+     "notBefore": null
+    },
+    {
+     "refId": "banyan-grove-gardens",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "hilltop-sunset-point",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "chapter-one-bookstore",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": 1150
+    }
+   ],
+   "times": [
+    [
+     0,
+     600,
+     675
+    ],
+    [
+     20,
+     720,
+     810
+    ],
+    [
+     15,
+     825,
+     900
+    ],
+    [
+     15,
+     915,
+     990
+    ],
+    [
+     40,
+     1030,
+     1090
+    ],
+    [
+     30,
+     1150,
+     1195
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-13",
+    "start": "07:00",
+    "end": "11:00",
+    "mood": "adventurous",
+    "budget": "comfy"
+   },
+   "a": {
+    "diet": "vegan",
+    "cuisines": [
+     "chinese",
+     "continental"
+    ],
+    "allergies": [],
+    "budget": "2500_5000",
+    "vibes": [
+     "cosy",
+     "live_music",
+     "fine_dining"
+    ],
+    "hobbies": [
+     "gaming",
+     "art",
+     "cooking"
+    ],
+    "lat": 13.0206,
+    "lon": 77.6232
+   },
+   "b": {
+    "diet": "veg",
+    "cuisines": [
+     "mughlai",
+     "italian",
+     "chinese"
+    ],
+    "allergies": [
+     "egg"
+    ],
+    "budget": "lt1000",
+    "vibes": [
+     "quiet"
+    ],
+    "hobbies": [
+     "art",
+     "photography",
+     "dancing",
+     "reading",
+     "cricket"
+    ],
+    "lat": 13.0365,
+    "lon": null
+   },
+   "stops": [
+    {
+     "refId": "kingfisher-lake-promenade",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "hilltop-sunset-point",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "chapter-one-bookstore",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": 600
+    }
+   ],
+   "times": [
+    [
+     0,
+     420,
+     480
+    ],
+    [
+     25,
+     505,
+     565
+    ],
+    [
+     30,
+     600,
+     645
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-14",
+    "start": "09:00",
+    "end": "14:00",
+    "mood": "foodie",
+    "budget": "splurge"
+   },
+   "a": {
+    "diet": "vegan",
+    "cuisines": [
+     "thai"
+    ],
+    "allergies": [],
+    "budget": "gt5000",
+    "vibes": [
+     "rooftop",
+     "fine_dining",
+     "outdoorsy"
+    ],
+    "hobbies": [
+     "fitness"
+    ],
+    "lat": null,
+    "lon": 77.59
+   },
+   "b": {
+    "diet": "veg",
+    "cuisines": [
+     "south_indian",
+     "cafe_bakery",
+     "north_indian",
+     "italian"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "outdoorsy",
+     "fine_dining"
+    ],
+    "hobbies": [
+     "movies",
+     "travel",
+     "art"
+    ],
+    "lat": null,
+    "lon": null
+   },
+   "stops": [
+    {
+     "refId": "paper-lantern-cafe",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "old-town-flower-market",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "bougainvillea-cafe",
+     "kind": "food",
+     "meal": "lunch",
+     "notBefore": 750
+    }
+   ],
+   "times": [
+    [
+     0,
+     540,
+     615
+    ],
+    [
+     35,
+     650,
+     695
+    ],
+    [
+     20,
+     750,
+     825
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-16",
+    "start": "10:00",
+    "end": "18:00",
+    "mood": "artsy",
+    "budget": "easy"
+   },
+   "a": {
+    "diet": "vegan",
+    "cuisines": [
+     "south_indian"
+    ],
+    "allergies": [],
+    "budget": "gt5000",
+    "vibes": [
+     "fine_dining",
+     "quiet",
+     "games"
+    ],
+    "hobbies": [
+     "reading"
+    ],
+    "lat": 12.981,
+    "lon": 77.7328
+   },
+   "b": {
+    "diet": "vegan",
+    "cuisines": [
+     "south_indian"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "fine_dining"
+    ],
+    "hobbies": [
+     "art"
+    ],
+    "lat": null,
+    "lon": 77.5811
+   },
+   "stops": [
+    {
+     "refId": "filter-foam",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "heritage-lanes-walk",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "paper-lantern-craft-corner",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "city-heritage-museum",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "chapter-one-bookstore",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     600,
+     675
+    ],
+    [
+     25,
+     700,
+     790
+    ],
+    [
+     20,
+     810,
+     900
+    ],
+    [
+     30,
+     930,
+     1020
+    ],
+    [
+     15,
+     1035,
+     1080
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-12",
+    "start": "11:00",
+    "end": "21:00",
+    "mood": "chill",
+    "budget": "comfy"
+   },
+   "a": {
+    "diet": "veg",
+    "cuisines": [
+     "south_indian",
+     "street_food"
+    ],
+    "allergies": [],
+    "budget": "2500_5000",
+    "vibes": [
+     "outdoorsy",
+     "rooftop",
+     "quiet"
+    ],
+    "hobbies": [
+     "reading",
+     "cooking"
+    ],
+    "lat": 12.97,
+    "lon": 77.59
+   },
+   "b": {
+    "diet": "jain",
+    "cuisines": [
+     "japanese",
+     "cafe_bakery",
+     "chinese",
+     "north_indian"
+    ],
+    "allergies": [],
+    "budget": "lt1000",
+    "vibes": [
+     "cosy"
+    ],
+    "hobbies": [
+     "music",
+     "art",
+     "movies",
+     "dancing",
+     "travel"
+    ],
+    "lat": 13.0022,
+    "lon": 77.5669
+   },
+   "stops": [
+    {
+     "refId": "benne-dosa-mane",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "udupi-ruchi",
+     "kind": "food",
+     "meal": "lunch",
+     "notBefore": null
+    },
+    {
+     "refId": "banyan-grove-gardens",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "heritage-lanes-walk",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "dice-dragons-board-game-cafe",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "punjab-junction",
+     "kind": "food",
+     "meal": "dinner",
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     660,
+     735
+    ],
+    [
+     20,
+     755,
+     830
+    ],
+    [
+     15,
+     845,
+     920
+    ],
+    [
+     15,
+     935,
+     1025
+    ],
+    [
+     20,
+     1045,
+     1135
+    ],
+    [
+     30,
+     1165,
+     1255
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-13",
+    "start": "13:00",
+    "end": "20:00",
+    "mood": "adventurous",
+    "budget": "splurge"
+   },
+   "a": {
+    "diet": "vegan",
+    "cuisines": [
+     "cafe_bakery",
+     "street_food",
+     "healthy",
+     "south_indian"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "games",
+     "quiet",
+     "fine_dining"
+    ],
+    "hobbies": [
+     "gaming",
+     "movies",
+     "dancing",
+     "cooking"
+    ],
+    "lat": 12.9443,
+    "lon": null
+   },
+   "b": {
+    "diet": "nonveg",
+    "cuisines": [
+     "street_food"
+    ],
+    "allergies": [],
+    "budget": "2500_5000",
+    "vibes": [
+     "quiet",
+     "rooftop",
+     "games"
+    ],
+    "hobbies": [
+     "trekking",
+     "art",
+     "dancing",
+     "fitness"
+    ],
+    "lat": 12.9985,
+    "lon": 77.7155
+   },
+   "stops": [
+    {
+     "refId": "sprout-sage",
+     "kind": "food",
+     "meal": "lunch",
+     "notBefore": null
+    },
+    {
+     "refId": "rocky-ridge-bouldering",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "kale-yeah",
+     "kind": "food",
+     "meal": "coffee",
+     "notBefore": null
+    },
+    {
+     "refId": "salsa-basics-hour",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "pebble-lake-walk",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     780,
+     855
+    ],
+    [
+     15,
+     870,
+     960
+    ],
+    [
+     55,
+     1015,
+     1060
+    ],
+    [
+     15,
+     1075,
+     1135
+    ],
+    [
+     15,
+     1150,
+     1195
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-14",
+    "start": "16:00",
+    "end": "23:00",
+    "mood": "foodie",
+    "budget": "easy"
+   },
+   "a": {
+    "diet": "nonveg",
+    "cuisines": [
+     "continental",
+     "street_food",
+     "mexican"
+    ],
+    "allergies": [],
+    "budget": "lt1000",
+    "vibes": [
+     "games",
+     "rooftop"
+    ],
+    "hobbies": [
+     "travel",
+     "movies",
+     "photography",
+     "gaming",
+     "cooking"
+    ],
+    "lat": 12.97,
+    "lon": 77.59
+   },
+   "b": {
+    "diet": "egg",
+    "cuisines": [
+     "mexican",
+     "north_indian",
+     "continental"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "outdoorsy",
+     "cosy"
+    ],
+    "hobbies": [
+     "gaming",
+     "photography",
+     "music",
+     "trekking"
+    ],
+    "lat": 12.9534,
+    "lon": 77.7075
+   },
+   "stops": [
+    {
+     "refId": "little-spice-cooking-class",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "pebble-lake-walk",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "chapter-one-bookstore",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     960,
+     1080
+    ],
+    [
+     25,
+     1105,
+     1150
+    ],
+    [
+     45,
+     1195,
+     1240
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-16",
+    "start": "10:00",
+    "end": "23:30",
+    "mood": "artsy",
+    "budget": "comfy"
+   },
+   "a": {
+    "diet": "jain",
+    "cuisines": [
+     "japanese",
+     "thai",
+     "mexican"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "cosy"
+    ],
+    "hobbies": [
+     "cricket",
+     "movies"
+    ],
+    "lat": 12.9811,
+    "lon": 77.7294
+   },
+   "b": {
+    "diet": "veg",
+    "cuisines": [
+     "italian",
+     "south_indian",
+     "healthy",
+     "japanese"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "outdoorsy",
+     "cosy"
+    ],
+    "hobbies": [
+     "movies",
+     "photography",
+     "dancing"
+    ],
+    "lat": null,
+    "lon": null
+   },
+   "stops": [
+    {
+     "refId": "sprout-sage",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "sunday-makers-market",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "kale-yeah",
+     "kind": "food",
+     "meal": "lunch",
+     "notBefore": null
+    },
+    {
+     "refId": "indigo-wall-gallery",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "chapter-one-bookstore",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "tandoor-tales",
+     "kind": "food",
+     "meal": "dinner",
+     "notBefore": 1140
+    }
+   ],
+   "times": [
+    [
+     0,
+     600,
+     675
+    ],
+    [
+     15,
+     690,
+     765
+    ],
+    [
+     60,
+     825,
+     900
+    ],
+    [
+     45,
+     945,
+     1005
+    ],
+    [
+     15,
+     1020,
+     1065
+    ],
+    [
+     25,
+     1140,
+     1230
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-12",
+    "start": "07:00",
+    "end": "11:00",
+    "mood": "chill",
+    "budget": "splurge"
+   },
+   "a": {
+    "diet": "jain",
+    "cuisines": [
+     "chinese",
+     "healthy"
+    ],
+    "allergies": [],
+    "budget": "gt5000",
+    "vibes": [
+     "games",
+     "outdoorsy",
+     "rooftop"
+    ],
+    "hobbies": [
+     "reading",
+     "cooking",
+     "fitness"
+    ],
+    "lat": 13.0213,
+    "lon": 77.6473
+   },
+   "b": {
+    "diet": "veg",
+    "cuisines": [
+     "healthy",
+     "japanese",
+     "cafe_bakery"
+    ],
+    "allergies": [],
+    "budget": "lt1000",
+    "vibes": [
+     "fine_dining",
+     "quiet",
+     "cosy"
+    ],
+    "hobbies": [
+     "movies"
+    ],
+    "lat": 12.97,
+    "lon": 77.59
+   },
+   "stops": [
+    {
+     "refId": "silver-oak-park",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "hilltop-sunset-point",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "second-shelf-book-cafe",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    }
+   ],
+   "times": [
+    [
+     0,
+     420,
+     480
+    ],
+    [
+     25,
+     505,
+     565
+    ],
+    [
+     20,
+     585,
+     645
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-13",
+    "start": "09:00",
+    "end": "14:00",
+    "mood": "adventurous",
+    "budget": "easy"
+   },
+   "a": {
+    "diet": "jain",
+    "cuisines": [
+     "street_food",
+     "japanese",
+     "healthy",
+     "italian"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "cosy"
+    ],
+    "hobbies": [
+     "cooking",
+     "reading",
+     "photography"
+    ],
+    "lat": 12.97,
+    "lon": 77.59
+   },
+   "b": {
+    "diet": "jain",
+    "cuisines": [
+     "north_indian",
+     "south_indian",
+     "street_food",
+     "italian"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "fine_dining",
+     "live_music",
+     "outdoorsy"
+    ],
+    "hobbies": [
+     "gaming",
+     "trekking",
+     "music",
+     "cricket",
+     "cooking"
+    ],
+    "lat": 12.97,
+    "lon": 77.59
+   },
+   "stops": [
+    {
+     "refId": "udupi-ruchi",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "butterfly-garden-trail",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "hilltop-sunset-point",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": 770
+    }
+   ],
+   "times": [
+    [
+     0,
+     540,
+     615
+    ],
+    [
+     25,
+     640,
+     700
+    ],
+    [
+     55,
+     770,
+     830
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-14",
+    "start": "10:00",
+    "end": "18:00",
+    "mood": "foodie",
+    "budget": "comfy"
+   },
+   "a": {
+    "diet": "egg",
+    "cuisines": [
+     "japanese"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "rooftop"
+    ],
+    "hobbies": [
+     "music",
+     "dancing"
+    ],
+    "lat": 12.9532,
+    "lon": 77.6383
+   },
+   "b": {
+    "diet": "vegan",
+    "cuisines": [
+     "continental"
+    ],
+    "allergies": [],
+    "budget": "lt1000",
+    "vibes": [
+     "live_music",
+     "games"
+    ],
+    "hobbies": [
+     "gaming",
+     "music"
+    ],
+    "lat": 12.97,
+    "lon": 77.59
+   },
+   "stops": [
+    {
+     "refId": "paper-lantern-cafe",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "little-spice-cooking-class",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "bougainvillea-cafe",
+     "kind": "food",
+     "meal": "lunch",
+     "notBefore": null
+    },
+    {
+     "refId": "filter-foam",
+     "kind": "food",
+     "meal": "coffee",
+     "notBefore": 960
+    }
+   ],
+   "times": [
+    [
+     0,
+     600,
+     675
+    ],
+    [
+     35,
+     710,
+     830
+    ],
+    [
+     30,
+     860,
+     935
+    ],
+    [
+     15,
+     960,
+     1005
+    ]
+   ]
+  },
+  {
+   "inputs": {
+    "date": "2026-12-16",
+    "start": "11:00",
+    "end": "21:00",
+    "mood": "artsy",
+    "budget": "splurge"
+   },
+   "a": {
+    "diet": "jain",
+    "cuisines": [
+     "japanese",
+     "street_food"
+    ],
+    "allergies": [],
+    "budget": "gt5000",
+    "vibes": [
+     "rooftop"
+    ],
+    "hobbies": [
+     "movies"
+    ],
+    "lat": 12.9079,
+    "lon": 77.6927
+   },
+   "b": {
+    "diet": "vegan",
+    "cuisines": [
+     "south_indian",
+     "street_food",
+     "thai",
+     "north_indian"
+    ],
+    "allergies": [],
+    "budget": "1000_2500",
+    "vibes": [
+     "quiet",
+     "live_music",
+     "cosy"
+    ],
+    "hobbies": [
+     "fitness",
+     "cooking",
+     "art"
+    ],
+    "lat": 12.9365,
+    "lon": 77.5718
+   },
+   "stops": [
+    {
+     "refId": "kale-yeah",
+     "kind": "food",
+     "meal": "brunch",
+     "notBefore": null
+    },
+    {
+     "refId": "sprout-sage",
+     "kind": "food",
+     "meal": "lunch",
+     "notBefore": null
+    },
+    {
+     "refId": "sunday-makers-market",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "rocky-ridge-bouldering",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": null
+    },
+    {
+     "refId": "salsa-basics-hour",
+     "kind": "activity",
+     "meal": null,
+     "notBefore": 1180
+    }
+   ],
+   "times": [
+    [
+     0,
+     660,
+     735
+    ],
+    [
+     55,
+     790,
+     865
+    ],
+    [
+     15,
+     880,
+     955
+    ],
+    [
+     15,
+     970,
+     1060
+    ],
+    [
+     60,
+     1180,
+     1240
+    ]
+   ]
+  }
+ ],
+ "travel": [
+  {
+   "from": "rasoi-courtyard",
+   "to": "annapoorna-tiffins",
+   "minutes": 25
+  },
+  {
+   "from": "maison-ivy",
+   "to": "kale-yeah",
+   "minutes": 40
+  },
+  {
+   "from": "pebble-lake-walk",
+   "to": "olive-lane",
+   "minutes": 70
+  },
+  {
+   "from": "skyline-social",
+   "to": "kale-yeah",
+   "minutes": 50
+  },
+  {
+   "from": "basil-burrata",
+   "to": "butterfly-garden-trail",
+   "minutes": 55
+  },
+  {
+   "from": "morning-ritual-cafe",
+   "to": "city-heritage-museum",
+   "minutes": 70
+  },
+  {
+   "from": "old-town-flower-market",
+   "to": "the-game-room",
+   "minutes": 10
+  },
+  {
+   "from": "thindi-street-food-lane",
+   "to": "trattoria-luna",
+   "minutes": 40
+  },
+  {
+   "from": "city-heritage-museum",
+   "to": "bean-bloom",
+   "minutes": 30
+  },
+  {
+   "from": "strike-zone-bowling",
+   "to": "sprout-sage",
+   "minutes": 65
+  },
+  {
+   "from": "umami-house",
+   "to": "aurum",
+   "minutes": 65
+  },
+  {
+   "from": "skyline-terrace-deck",
+   "to": "brew-theory",
+   "minutes": 40
+  },
+  {
+   "from": "kingfisher-lake-promenade",
+   "to": "dilli-darbar-kitchen",
+   "minutes": 65
+  },
+  {
+   "from": "green-bowl-co",
+   "to": "blue-note-listening-room",
+   "minutes": 40
+  },
+  {
+   "from": "umami-house",
+   "to": "trattoria-luna",
+   "minutes": 75
+  },
+  {
+   "from": "umami-house",
+   "to": "sunday-makers-market",
+   "minutes": 15
+  },
+  {
+   "from": "the-spice-route-house",
+   "to": "lotus-lane",
+   "minutes": 55
+  },
+  {
+   "from": "tokyo-alley",
+   "to": "second-shelf-book-cafe",
+   "minutes": 45
+  },
+  {
+   "from": "starlight-rooftop",
+   "to": "altitude-21",
+   "minutes": 40
+  },
+  {
+   "from": "starlight-classic-cinema",
+   "to": "paper-lantern-craft-corner",
+   "minutes": 35
+  },
+  {
+   "from": "green-bowl-co",
+   "to": "lotus-lane",
+   "minutes": 65
+  },
+  {
+   "from": "sakura-table",
+   "to": "trattoria-luna",
+   "minutes": 50
+  },
+  {
+   "from": "rooftop-movie-nights",
+   "to": "cantonment-cycle-trail",
+   "minutes": 40
+  },
+  {
+   "from": "bamboo-garden",
+   "to": "open-air-amphitheatre",
+   "minutes": 85
+  },
+  {
+   "from": "bougainvillea-cafe",
+   "to": "tokyo-alley",
+   "minutes": 40
+  },
+  {
+   "from": "the-little-crumb",
+   "to": "cloud-nine-terrace",
+   "minutes": 30
+  },
+  {
+   "from": "sunday-makers-market",
+   "to": "kingfisher-lake-promenade",
+   "minutes": 80
+  },
+  {
+   "from": "skyline-social",
+   "to": "sunday-makers-market",
+   "minutes": 75
+  },
+  {
+   "from": "casa-calavera",
+   "to": "checkmate-cafe",
+   "minutes": 45
+  },
+  {
+   "from": "sprout-sage",
+   "to": "butterfly-garden-trail",
+   "minutes": 80
+  },
+  {
+   "from": "paper-lantern-craft-corner",
+   "to": "altitude-21",
+   "minutes": 30
+  },
+  {
+   "from": "the-little-crumb",
+   "to": "kingfisher-lake-promenade",
+   "minutes": 40
+  },
+  {
+   "from": "little-spice-cooking-class",
+   "to": "trattoria-luna",
+   "minutes": 40
+  },
+  {
+   "from": "night-market-bazaar",
+   "to": "punjab-junction",
+   "minutes": 15
+  },
+  {
+   "from": "umami-house",
+   "to": "rocky-ridge-bouldering",
+   "minutes": 15
+  },
+  {
+   "from": "aurum",
+   "to": "paper-lantern-cafe",
+   "minutes": 45
+  },
+  {
+   "from": "olive-lane",
+   "to": "the-gilded-spoon",
+   "minutes": 10
+  },
+  {
+   "from": "blue-note-listening-room",
+   "to": "second-shelf-book-cafe",
+   "minutes": 35
+  },
+  {
+   "from": "bean-bloom",
+   "to": "taco-libre",
+   "minutes": 35
+  },
+  {
+   "from": "sunday-makers-market",
+   "to": "science-stars-hall",
+   "minutes": 80
+  }
+ ],
+ "checks": [
+  {
+   "inputs": {
+    "date": "2026-12-12",
+    "start": "11:00",
+    "end": "21:00",
+    "mood": "chill",
+    "budget": "comfy"
+   },
+   "error": null
+  },
+  {
+   "inputs": {
+    "date": "2026-12-06",
+    "start": "11:00",
+    "end": "21:00",
+    "mood": "chill",
+    "budget": "comfy"
+   },
+   "error": "Pick a day in the next two weeks."
+  },
+  {
+   "inputs": {
+    "date": "2026-12-21",
+    "start": "11:00",
+    "end": "21:00",
+    "mood": "chill",
+    "budget": "comfy"
+   },
+   "error": "Pick a day in the next two weeks."
+  },
+  {
+   "inputs": {
+    "date": "2026-12-12",
+    "start": "06:30",
+    "end": "12:00",
+    "mood": "chill",
+    "budget": "comfy"
+   },
+   "error": "Days can run from 7:00 AM to 11:30 PM."
+  },
+  {
+   "inputs": {
+    "date": "2026-12-12",
+    "start": "11:00",
+    "end": "13:30",
+    "mood": "chill",
+    "budget": "comfy"
+   },
+   "error": "Make the day between 3 and 14 hours long."
+  },
+  {
+   "inputs": {
+    "date": "2026-12-12",
+    "start": "08:00",
+    "end": "23:00",
+    "mood": "chill",
+    "budget": "comfy"
+   },
+   "error": "Make the day between 3 and 14 hours long."
+  },
+  {
+   "inputs": {
+    "date": "2026-12-12",
+    "start": "11:00",
+    "end": "21:00",
+    "mood": "sleepy",
+    "budget": "comfy"
+   },
+   "error": "Pick a mood for the day."
+  },
+  {
+   "inputs": {
+    "date": "2026-12-12",
+    "start": "11:00",
+    "end": "21:00",
+    "mood": "artsy",
+    "budget": "free"
+   },
+   "error": "Pick a budget."
+  },
+  {
+   "inputs": {
+    "date": "2026-12-07",
+    "start": "10:30",
+    "end": "18:00",
+    "mood": "artsy",
+    "budget": "easy"
+   },
+   "error": "Start at least an hour from now."
+  },
+  {
+   "inputs": {
+    "date": "2026-12-07",
+    "start": "11:00",
+    "end": "18:00",
+    "mood": "artsy",
+    "budget": "easy"
+   },
+   "error": null
+  }
+ ]
+}

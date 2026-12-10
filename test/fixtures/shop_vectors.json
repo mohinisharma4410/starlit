@@ -1,0 +1,3983 @@
+{
+ "cases": [
+  {
+   "recipient": {
+    "flowers": [
+     "none"
+    ],
+    "chocolates": [
+     "none"
+    ],
+    "allergies": [],
+    "diet": null
+   },
+   "expected": {
+    "flowers": [],
+    "chocolates": [],
+    "flowersNote": "not_into",
+    "chocolatesNote": "not_into",
+    "matched": {}
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "mixed"
+    ],
+    "chocolates": [
+     "truffles",
+     "fruit_nut"
+    ],
+    "allergies": [],
+    "diet": "jain"
+   },
+   "expected": {
+    "flowers": [
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "fruit-nut-slab",
+     "dark-truffles-9",
+     "assorted-truffles-16",
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "dark-orange-thins",
+     "white-raspberry",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "hazelnut-praline"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "sunflower-rose-mix": [
+      "mixed"
+     ],
+     "orchid-lily-luxe": [
+      "mixed"
+     ],
+     "seasonal-mixed": [
+      "mixed"
+     ],
+     "dark-truffles-9": [
+      "truffles"
+     ],
+     "assorted-truffles-16": [
+      "truffles"
+     ],
+     "fruit-nut-slab": [
+      "fruit_nut"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [],
+    "chocolates": [
+     "truffles"
+    ],
+    "allergies": [],
+    "diet": null
+   },
+   "expected": {
+    "flowers": [
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "dark-truffles-9",
+     "assorted-truffles-16",
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "white-raspberry",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "caramel-brownie-bites",
+     "hazelnut-praline"
+    ],
+    "flowersNote": "no_favourites",
+    "chocolatesNote": null,
+    "matched": {
+     "dark-truffles-9": [
+      "truffles"
+     ],
+     "assorted-truffles-16": [
+      "truffles"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [],
+    "chocolates": [],
+    "allergies": [
+     "dairy"
+    ],
+    "diet": "vegan"
+   },
+   "expected": {
+    "flowers": [
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "dark-70-duo",
+     "dark-orange-thins",
+     "vegan-almond-rocks"
+    ],
+    "flowersNote": "no_favourites",
+    "chocolatesNote": "no_favourites",
+    "matched": {}
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "roses",
+     "orchids"
+    ],
+    "chocolates": [],
+    "allergies": [],
+    "diet": "vegan"
+   },
+   "expected": {
+    "flowers": [
+     "single-rose",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "sunflower-rose-mix",
+     "purple-orchid",
+     "orchid-lily-luxe",
+     "seasonal-mixed",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "white-lilies",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "dark-70-duo",
+     "dark-orange-thins",
+     "vegan-almond-rocks"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": "no_favourites",
+    "matched": {
+     "classic-red-roses": [
+      "roses"
+     ],
+     "blush-pink-roses": [
+      "roses"
+     ],
+     "single-rose": [
+      "roses"
+     ],
+     "sunflower-rose-mix": [
+      "roses"
+     ],
+     "purple-orchid": [
+      "orchids"
+     ],
+     "orchid-lily-luxe": [
+      "orchids"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "lilies"
+    ],
+    "chocolates": [
+     "milk"
+    ],
+    "allergies": [],
+    "diet": "veg"
+   },
+   "expected": {
+    "flowers": [
+     "white-lilies",
+     "orchid-lily-luxe",
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "milk-hearts",
+     "gf-milk-minis",
+     "fruit-nut-slab",
+     "sea-salt-caramel",
+     "hazelnut-praline",
+     "assorted-truffles-16",
+     "dark-70-duo",
+     "dark-orange-thins",
+     "white-raspberry",
+     "vegan-almond-rocks",
+     "dark-truffles-9"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "white-lilies": [
+      "lilies"
+     ],
+     "orchid-lily-luxe": [
+      "lilies"
+     ],
+     "assorted-truffles-16": [
+      "milk"
+     ],
+     "milk-hearts": [
+      "milk"
+     ],
+     "gf-milk-minis": [
+      "milk"
+     ],
+     "hazelnut-praline": [
+      "milk"
+     ],
+     "sea-salt-caramel": [
+      "milk"
+     ],
+     "fruit-nut-slab": [
+      "milk"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [],
+    "chocolates": [
+     "caramel",
+     "hazelnut"
+    ],
+    "allergies": [],
+    "diet": "veg"
+   },
+   "expected": {
+    "flowers": [
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "sea-salt-caramel",
+     "hazelnut-praline",
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "white-raspberry",
+     "vegan-almond-rocks",
+     "dark-truffles-9",
+     "assorted-truffles-16"
+    ],
+    "flowersNote": "no_favourites",
+    "chocolatesNote": null,
+    "matched": {
+     "hazelnut-praline": [
+      "hazelnut"
+     ],
+     "sea-salt-caramel": [
+      "caramel"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [],
+    "chocolates": [],
+    "allergies": [],
+    "diet": "egg"
+   },
+   "expected": {
+    "flowers": [
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "white-raspberry",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "caramel-brownie-bites",
+     "hazelnut-praline",
+     "dark-truffles-9",
+     "assorted-truffles-16"
+    ],
+    "flowersNote": "no_favourites",
+    "chocolatesNote": "no_favourites",
+    "matched": {}
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [],
+    "chocolates": [
+     "white"
+    ],
+    "allergies": [],
+    "diet": "jain"
+   },
+   "expected": {
+    "flowers": [
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "white-raspberry",
+     "assorted-truffles-16",
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "hazelnut-praline",
+     "dark-truffles-9"
+    ],
+    "flowersNote": "no_favourites",
+    "chocolatesNote": null,
+    "matched": {
+     "assorted-truffles-16": [
+      "white"
+     ],
+     "white-raspberry": [
+      "white"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "none"
+    ],
+    "chocolates": [
+     "fruit_nut",
+     "milk"
+    ],
+    "allergies": [
+     "dairy",
+     "seafood"
+    ],
+    "diet": "nonveg"
+   },
+   "expected": {
+    "flowers": [],
+    "chocolates": [
+     "dark-70-duo",
+     "dark-orange-thins",
+     "vegan-almond-rocks"
+    ],
+    "flowersNote": "not_into",
+    "chocolatesNote": null,
+    "matched": {}
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [],
+    "chocolates": [
+     "hazelnut"
+    ],
+    "allergies": [],
+    "diet": "nonveg"
+   },
+   "expected": {
+    "flowers": [
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "hazelnut-praline",
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "white-raspberry",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "caramel-brownie-bites",
+     "dark-truffles-9",
+     "assorted-truffles-16"
+    ],
+    "flowersNote": "no_favourites",
+    "chocolatesNote": null,
+    "matched": {
+     "hazelnut-praline": [
+      "hazelnut"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [],
+    "chocolates": [
+     "none"
+    ],
+    "allergies": [
+     "soy",
+     "nuts"
+    ],
+    "diet": "jain"
+   },
+   "expected": {
+    "flowers": [
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [],
+    "flowersNote": "no_favourites",
+    "chocolatesNote": "not_into",
+    "matched": {}
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "gerberas",
+     "sunflowers"
+    ],
+    "chocolates": [],
+    "allergies": [
+     "seafood"
+    ],
+    "diet": null
+   },
+   "expected": {
+    "flowers": [
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "sunflower-rose-mix",
+     "seasonal-mixed",
+     "orchid-lily-luxe",
+     "single-rose",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "white-raspberry",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "caramel-brownie-bites",
+     "hazelnut-praline",
+     "dark-truffles-9",
+     "assorted-truffles-16"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": "no_favourites",
+    "matched": {
+     "sunflower-sunshine": [
+      "sunflowers"
+     ],
+     "sunflower-rose-mix": [
+      "sunflowers"
+     ],
+     "gerbera-rainbow": [
+      "gerberas"
+     ],
+     "mini-gerbera-jar": [
+      "gerberas"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "lilies"
+    ],
+    "chocolates": [
+     "hazelnut"
+    ],
+    "allergies": [],
+    "diet": "veg"
+   },
+   "expected": {
+    "flowers": [
+     "white-lilies",
+     "orchid-lily-luxe",
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "hazelnut-praline",
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "white-raspberry",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "dark-truffles-9",
+     "assorted-truffles-16"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "white-lilies": [
+      "lilies"
+     ],
+     "orchid-lily-luxe": [
+      "lilies"
+     ],
+     "hazelnut-praline": [
+      "hazelnut"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "roses"
+    ],
+    "chocolates": [
+     "white",
+     "hazelnut"
+    ],
+    "allergies": [
+     "gluten"
+    ],
+    "diet": "vegan"
+   },
+   "expected": {
+    "flowers": [
+     "single-rose",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "sunflower-rose-mix",
+     "seasonal-mixed",
+     "orchid-lily-luxe",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "dark-70-duo",
+     "dark-orange-thins",
+     "vegan-almond-rocks"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "classic-red-roses": [
+      "roses"
+     ],
+     "blush-pink-roses": [
+      "roses"
+     ],
+     "single-rose": [
+      "roses"
+     ],
+     "sunflower-rose-mix": [
+      "roses"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "mixed",
+     "roses"
+    ],
+    "chocolates": [
+     "dark"
+    ],
+    "allergies": [],
+    "diet": "jain"
+   },
+   "expected": {
+    "flowers": [
+     "single-rose",
+     "blush-pink-roses",
+     "seasonal-mixed",
+     "classic-red-roses",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "dark-70-duo",
+     "dark-orange-thins",
+     "vegan-almond-rocks",
+     "dark-truffles-9",
+     "assorted-truffles-16",
+     "milk-hearts",
+     "gf-milk-minis",
+     "fruit-nut-slab",
+     "white-raspberry",
+     "sea-salt-caramel",
+     "hazelnut-praline"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "classic-red-roses": [
+      "roses"
+     ],
+     "blush-pink-roses": [
+      "roses"
+     ],
+     "single-rose": [
+      "roses"
+     ],
+     "sunflower-rose-mix": [
+      "roses",
+      "mixed"
+     ],
+     "orchid-lily-luxe": [
+      "mixed"
+     ],
+     "seasonal-mixed": [
+      "mixed"
+     ],
+     "dark-70-duo": [
+      "dark"
+     ],
+     "dark-orange-thins": [
+      "dark"
+     ],
+     "vegan-almond-rocks": [
+      "dark"
+     ],
+     "dark-truffles-9": [
+      "dark"
+     ],
+     "assorted-truffles-16": [
+      "dark"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [],
+    "chocolates": [],
+    "allergies": [],
+    "diet": "vegan"
+   },
+   "expected": {
+    "flowers": [
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "dark-70-duo",
+     "dark-orange-thins",
+     "vegan-almond-rocks"
+    ],
+    "flowersNote": "no_favourites",
+    "chocolatesNote": "no_favourites",
+    "matched": {}
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "orchids"
+    ],
+    "chocolates": [
+     "caramel"
+    ],
+    "allergies": [
+     "nuts"
+    ],
+    "diet": "jain"
+   },
+   "expected": {
+    "flowers": [
+     "purple-orchid",
+     "orchid-lily-luxe",
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "sea-salt-caramel",
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "dark-orange-thins",
+     "white-raspberry",
+     "dark-truffles-9",
+     "assorted-truffles-16"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "purple-orchid": [
+      "orchids"
+     ],
+     "orchid-lily-luxe": [
+      "orchids"
+     ],
+     "sea-salt-caramel": [
+      "caramel"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "none"
+    ],
+    "chocolates": [
+     "truffles",
+     "white"
+    ],
+    "allergies": [],
+    "diet": "veg"
+   },
+   "expected": {
+    "flowers": [],
+    "chocolates": [
+     "white-raspberry",
+     "dark-truffles-9",
+     "assorted-truffles-16",
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "hazelnut-praline"
+    ],
+    "flowersNote": "not_into",
+    "chocolatesNote": null,
+    "matched": {
+     "dark-truffles-9": [
+      "truffles"
+     ],
+     "assorted-truffles-16": [
+      "truffles",
+      "white"
+     ],
+     "white-raspberry": [
+      "white"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "roses"
+    ],
+    "chocolates": [],
+    "allergies": [
+     "gluten",
+     "dairy"
+    ],
+    "diet": "nonveg"
+   },
+   "expected": {
+    "flowers": [
+     "single-rose",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "sunflower-rose-mix",
+     "seasonal-mixed",
+     "orchid-lily-luxe",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "dark-70-duo",
+     "dark-orange-thins",
+     "vegan-almond-rocks"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": "no_favourites",
+    "matched": {
+     "classic-red-roses": [
+      "roses"
+     ],
+     "blush-pink-roses": [
+      "roses"
+     ],
+     "single-rose": [
+      "roses"
+     ],
+     "sunflower-rose-mix": [
+      "roses"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "gerberas"
+    ],
+    "chocolates": [
+     "dark",
+     "white"
+    ],
+    "allergies": [],
+    "diet": "nonveg"
+   },
+   "expected": {
+    "flowers": [
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "dark-70-duo",
+     "dark-orange-thins",
+     "white-raspberry",
+     "vegan-almond-rocks",
+     "dark-truffles-9",
+     "assorted-truffles-16",
+     "milk-hearts",
+     "gf-milk-minis",
+     "fruit-nut-slab",
+     "sea-salt-caramel",
+     "caramel-brownie-bites",
+     "hazelnut-praline"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "gerbera-rainbow": [
+      "gerberas"
+     ],
+     "mini-gerbera-jar": [
+      "gerberas"
+     ],
+     "dark-70-duo": [
+      "dark"
+     ],
+     "dark-orange-thins": [
+      "dark"
+     ],
+     "vegan-almond-rocks": [
+      "dark"
+     ],
+     "dark-truffles-9": [
+      "dark"
+     ],
+     "assorted-truffles-16": [
+      "dark",
+      "white"
+     ],
+     "white-raspberry": [
+      "white"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [],
+    "chocolates": [],
+    "allergies": [],
+    "diet": null
+   },
+   "expected": {
+    "flowers": [
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "white-raspberry",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "caramel-brownie-bites",
+     "hazelnut-praline",
+     "dark-truffles-9",
+     "assorted-truffles-16"
+    ],
+    "flowersNote": "no_favourites",
+    "chocolatesNote": "no_favourites",
+    "matched": {}
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "sunflowers",
+     "tulips"
+    ],
+    "chocolates": [
+     "none"
+    ],
+    "allergies": [],
+    "diet": "veg"
+   },
+   "expected": {
+    "flowers": [
+     "sunflower-sunshine",
+     "sunflower-rose-mix",
+     "tulip-trio",
+     "seasonal-mixed",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid"
+    ],
+    "chocolates": [],
+    "flowersNote": null,
+    "chocolatesNote": "not_into",
+    "matched": {
+     "sunflower-sunshine": [
+      "sunflowers"
+     ],
+     "sunflower-rose-mix": [
+      "sunflowers"
+     ],
+     "tulip-trio": [
+      "tulips"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "orchids",
+     "tulips"
+    ],
+    "chocolates": [],
+    "allergies": [
+     "gluten",
+     "egg"
+    ],
+    "diet": "vegan"
+   },
+   "expected": {
+    "flowers": [
+     "purple-orchid",
+     "tulip-trio",
+     "orchid-lily-luxe",
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies"
+    ],
+    "chocolates": [
+     "dark-70-duo",
+     "dark-orange-thins",
+     "vegan-almond-rocks"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": "no_favourites",
+    "matched": {
+     "tulip-trio": [
+      "tulips"
+     ],
+     "purple-orchid": [
+      "orchids"
+     ],
+     "orchid-lily-luxe": [
+      "orchids"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "tulips",
+     "lilies"
+    ],
+    "chocolates": [],
+    "allergies": [],
+    "diet": null
+   },
+   "expected": {
+    "flowers": [
+     "white-lilies",
+     "tulip-trio",
+     "orchid-lily-luxe",
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "purple-orchid"
+    ],
+    "chocolates": [
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "white-raspberry",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "caramel-brownie-bites",
+     "hazelnut-praline",
+     "dark-truffles-9",
+     "assorted-truffles-16"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": "no_favourites",
+    "matched": {
+     "white-lilies": [
+      "lilies"
+     ],
+     "tulip-trio": [
+      "tulips"
+     ],
+     "orchid-lily-luxe": [
+      "lilies"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [],
+    "chocolates": [
+     "white"
+    ],
+    "allergies": [],
+    "diet": "egg"
+   },
+   "expected": {
+    "flowers": [
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "white-raspberry",
+     "assorted-truffles-16",
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "caramel-brownie-bites",
+     "hazelnut-praline",
+     "dark-truffles-9"
+    ],
+    "flowersNote": "no_favourites",
+    "chocolatesNote": null,
+    "matched": {
+     "assorted-truffles-16": [
+      "white"
+     ],
+     "white-raspberry": [
+      "white"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "orchids",
+     "lilies"
+    ],
+    "chocolates": [
+     "truffles",
+     "hazelnut"
+    ],
+    "allergies": [
+     "gluten"
+    ],
+    "diet": "egg"
+   },
+   "expected": {
+    "flowers": [
+     "white-lilies",
+     "purple-orchid",
+     "orchid-lily-luxe",
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "hazelnut-praline",
+     "dark-truffles-9",
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "white-raspberry",
+     "sea-salt-caramel",
+     "vegan-almond-rocks"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "white-lilies": [
+      "lilies"
+     ],
+     "purple-orchid": [
+      "orchids"
+     ],
+     "orchid-lily-luxe": [
+      "orchids",
+      "lilies"
+     ],
+     "dark-truffles-9": [
+      "truffles"
+     ],
+     "hazelnut-praline": [
+      "hazelnut"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "none"
+    ],
+    "chocolates": [],
+    "allergies": [],
+    "diet": "nonveg"
+   },
+   "expected": {
+    "flowers": [],
+    "chocolates": [
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "white-raspberry",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "caramel-brownie-bites",
+     "hazelnut-praline",
+     "dark-truffles-9",
+     "assorted-truffles-16"
+    ],
+    "flowersNote": "not_into",
+    "chocolatesNote": "no_favourites",
+    "matched": {}
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [],
+    "chocolates": [
+     "caramel"
+    ],
+    "allergies": [],
+    "diet": "jain"
+   },
+   "expected": {
+    "flowers": [
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "sea-salt-caramel",
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "white-raspberry",
+     "vegan-almond-rocks",
+     "hazelnut-praline",
+     "dark-truffles-9",
+     "assorted-truffles-16"
+    ],
+    "flowersNote": "no_favourites",
+    "chocolatesNote": null,
+    "matched": {
+     "sea-salt-caramel": [
+      "caramel"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "tulips"
+    ],
+    "chocolates": [
+     "fruit_nut",
+     "white"
+    ],
+    "allergies": [],
+    "diet": "nonveg"
+   },
+   "expected": {
+    "flowers": [
+     "tulip-trio",
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid"
+    ],
+    "chocolates": [
+     "fruit-nut-slab",
+     "white-raspberry",
+     "assorted-truffles-16",
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "dark-orange-thins",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "caramel-brownie-bites",
+     "hazelnut-praline",
+     "dark-truffles-9"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "tulip-trio": [
+      "tulips"
+     ],
+     "assorted-truffles-16": [
+      "white"
+     ],
+     "white-raspberry": [
+      "white"
+     ],
+     "fruit-nut-slab": [
+      "fruit_nut"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "tulips"
+    ],
+    "chocolates": [],
+    "allergies": [
+     "dairy",
+     "seafood"
+    ],
+    "diet": "nonveg"
+   },
+   "expected": {
+    "flowers": [
+     "tulip-trio",
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid"
+    ],
+    "chocolates": [
+     "dark-70-duo",
+     "dark-orange-thins",
+     "vegan-almond-rocks"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": "no_favourites",
+    "matched": {
+     "tulip-trio": [
+      "tulips"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [],
+    "chocolates": [],
+    "allergies": [],
+    "diet": "jain"
+   },
+   "expected": {
+    "flowers": [
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "white-raspberry",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "hazelnut-praline",
+     "dark-truffles-9",
+     "assorted-truffles-16"
+    ],
+    "flowersNote": "no_favourites",
+    "chocolatesNote": "no_favourites",
+    "matched": {}
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "mixed",
+     "orchids"
+    ],
+    "chocolates": [
+     "dark"
+    ],
+    "allergies": [],
+    "diet": "nonveg"
+   },
+   "expected": {
+    "flowers": [
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "purple-orchid",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "dark-70-duo",
+     "dark-orange-thins",
+     "vegan-almond-rocks",
+     "dark-truffles-9",
+     "assorted-truffles-16",
+     "milk-hearts",
+     "gf-milk-minis",
+     "fruit-nut-slab",
+     "white-raspberry",
+     "sea-salt-caramel",
+     "caramel-brownie-bites",
+     "hazelnut-praline"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "sunflower-rose-mix": [
+      "mixed"
+     ],
+     "purple-orchid": [
+      "orchids"
+     ],
+     "orchid-lily-luxe": [
+      "orchids",
+      "mixed"
+     ],
+     "seasonal-mixed": [
+      "mixed"
+     ],
+     "dark-70-duo": [
+      "dark"
+     ],
+     "dark-orange-thins": [
+      "dark"
+     ],
+     "vegan-almond-rocks": [
+      "dark"
+     ],
+     "dark-truffles-9": [
+      "dark"
+     ],
+     "assorted-truffles-16": [
+      "dark"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "orchids",
+     "gerberas"
+    ],
+    "chocolates": [
+     "none"
+    ],
+    "allergies": [
+     "gluten"
+    ],
+    "diet": "jain"
+   },
+   "expected": {
+    "flowers": [
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "purple-orchid",
+     "orchid-lily-luxe",
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "single-rose",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "tulip-trio"
+    ],
+    "chocolates": [],
+    "flowersNote": null,
+    "chocolatesNote": "not_into",
+    "matched": {
+     "purple-orchid": [
+      "orchids"
+     ],
+     "orchid-lily-luxe": [
+      "orchids"
+     ],
+     "gerbera-rainbow": [
+      "gerberas"
+     ],
+     "mini-gerbera-jar": [
+      "gerberas"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "gerberas",
+     "sunflowers"
+    ],
+    "chocolates": [
+     "white"
+    ],
+    "allergies": [],
+    "diet": null
+   },
+   "expected": {
+    "flowers": [
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "sunflower-rose-mix",
+     "seasonal-mixed",
+     "orchid-lily-luxe",
+     "single-rose",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "white-raspberry",
+     "assorted-truffles-16",
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "caramel-brownie-bites",
+     "hazelnut-praline",
+     "dark-truffles-9"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "sunflower-sunshine": [
+      "sunflowers"
+     ],
+     "sunflower-rose-mix": [
+      "sunflowers"
+     ],
+     "gerbera-rainbow": [
+      "gerberas"
+     ],
+     "mini-gerbera-jar": [
+      "gerberas"
+     ],
+     "assorted-truffles-16": [
+      "white"
+     ],
+     "white-raspberry": [
+      "white"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "sunflowers",
+     "mixed"
+    ],
+    "chocolates": [
+     "milk",
+     "caramel"
+    ],
+    "allergies": [],
+    "diet": "vegan"
+   },
+   "expected": {
+    "flowers": [
+     "sunflower-sunshine",
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "dark-70-duo",
+     "dark-orange-thins",
+     "vegan-almond-rocks"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "sunflower-sunshine": [
+      "sunflowers"
+     ],
+     "sunflower-rose-mix": [
+      "sunflowers",
+      "mixed"
+     ],
+     "orchid-lily-luxe": [
+      "mixed"
+     ],
+     "seasonal-mixed": [
+      "mixed"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "none"
+    ],
+    "chocolates": [
+     "truffles",
+     "white"
+    ],
+    "allergies": [
+     "seafood"
+    ],
+    "diet": "nonveg"
+   },
+   "expected": {
+    "flowers": [],
+    "chocolates": [
+     "white-raspberry",
+     "dark-truffles-9",
+     "assorted-truffles-16",
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "caramel-brownie-bites",
+     "hazelnut-praline"
+    ],
+    "flowersNote": "not_into",
+    "chocolatesNote": null,
+    "matched": {
+     "dark-truffles-9": [
+      "truffles"
+     ],
+     "assorted-truffles-16": [
+      "truffles",
+      "white"
+     ],
+     "white-raspberry": [
+      "white"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "gerberas",
+     "mixed"
+    ],
+    "chocolates": [
+     "white"
+    ],
+    "allergies": [
+     "egg"
+    ],
+    "diet": "vegan"
+   },
+   "expected": {
+    "flowers": [
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "dark-70-duo",
+     "dark-orange-thins",
+     "vegan-almond-rocks"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "sunflower-rose-mix": [
+      "mixed"
+     ],
+     "orchid-lily-luxe": [
+      "mixed"
+     ],
+     "gerbera-rainbow": [
+      "gerberas"
+     ],
+     "mini-gerbera-jar": [
+      "gerberas"
+     ],
+     "seasonal-mixed": [
+      "mixed"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "mixed"
+    ],
+    "chocolates": [],
+    "allergies": [],
+    "diet": null
+   },
+   "expected": {
+    "flowers": [
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "white-raspberry",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "caramel-brownie-bites",
+     "hazelnut-praline",
+     "dark-truffles-9",
+     "assorted-truffles-16"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": "no_favourites",
+    "matched": {
+     "sunflower-rose-mix": [
+      "mixed"
+     ],
+     "orchid-lily-luxe": [
+      "mixed"
+     ],
+     "seasonal-mixed": [
+      "mixed"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "sunflowers"
+    ],
+    "chocolates": [
+     "caramel"
+    ],
+    "allergies": [],
+    "diet": "egg"
+   },
+   "expected": {
+    "flowers": [
+     "sunflower-sunshine",
+     "sunflower-rose-mix",
+     "seasonal-mixed",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "sea-salt-caramel",
+     "caramel-brownie-bites",
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "white-raspberry",
+     "vegan-almond-rocks",
+     "hazelnut-praline",
+     "dark-truffles-9",
+     "assorted-truffles-16"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "sunflower-sunshine": [
+      "sunflowers"
+     ],
+     "sunflower-rose-mix": [
+      "sunflowers"
+     ],
+     "sea-salt-caramel": [
+      "caramel"
+     ],
+     "caramel-brownie-bites": [
+      "caramel"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "mixed"
+    ],
+    "chocolates": [
+     "white"
+    ],
+    "allergies": [],
+    "diet": null
+   },
+   "expected": {
+    "flowers": [
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "white-raspberry",
+     "assorted-truffles-16",
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "caramel-brownie-bites",
+     "hazelnut-praline",
+     "dark-truffles-9"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "sunflower-rose-mix": [
+      "mixed"
+     ],
+     "orchid-lily-luxe": [
+      "mixed"
+     ],
+     "seasonal-mixed": [
+      "mixed"
+     ],
+     "assorted-truffles-16": [
+      "white"
+     ],
+     "white-raspberry": [
+      "white"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "gerberas",
+     "tulips"
+    ],
+    "chocolates": [],
+    "allergies": [],
+    "diet": "jain"
+   },
+   "expected": {
+    "flowers": [
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "tulip-trio",
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid"
+    ],
+    "chocolates": [
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "white-raspberry",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "hazelnut-praline",
+     "dark-truffles-9",
+     "assorted-truffles-16"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": "no_favourites",
+    "matched": {
+     "tulip-trio": [
+      "tulips"
+     ],
+     "gerbera-rainbow": [
+      "gerberas"
+     ],
+     "mini-gerbera-jar": [
+      "gerberas"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "gerberas",
+     "tulips"
+    ],
+    "chocolates": [
+     "caramel"
+    ],
+    "allergies": [],
+    "diet": null
+   },
+   "expected": {
+    "flowers": [
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "tulip-trio",
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid"
+    ],
+    "chocolates": [
+     "sea-salt-caramel",
+     "caramel-brownie-bites",
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "white-raspberry",
+     "vegan-almond-rocks",
+     "hazelnut-praline",
+     "dark-truffles-9",
+     "assorted-truffles-16"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "tulip-trio": [
+      "tulips"
+     ],
+     "gerbera-rainbow": [
+      "gerberas"
+     ],
+     "mini-gerbera-jar": [
+      "gerberas"
+     ],
+     "sea-salt-caramel": [
+      "caramel"
+     ],
+     "caramel-brownie-bites": [
+      "caramel"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "gerberas"
+    ],
+    "chocolates": [],
+    "allergies": [
+     "seafood",
+     "soy"
+    ],
+    "diet": null
+   },
+   "expected": {
+    "flowers": [
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "gf-milk-minis",
+     "dark-orange-thins",
+     "white-raspberry",
+     "vegan-almond-rocks",
+     "caramel-brownie-bites",
+     "dark-truffles-9"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": "no_favourites",
+    "matched": {
+     "gerbera-rainbow": [
+      "gerberas"
+     ],
+     "mini-gerbera-jar": [
+      "gerberas"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [],
+    "chocolates": [
+     "none"
+    ],
+    "allergies": [
+     "dairy",
+     "nuts"
+    ],
+    "diet": "vegan"
+   },
+   "expected": {
+    "flowers": [
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [],
+    "flowersNote": "no_favourites",
+    "chocolatesNote": "not_into",
+    "matched": {}
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "none"
+    ],
+    "chocolates": [],
+    "allergies": [],
+    "diet": "veg"
+   },
+   "expected": {
+    "flowers": [],
+    "chocolates": [
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "white-raspberry",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "hazelnut-praline",
+     "dark-truffles-9",
+     "assorted-truffles-16"
+    ],
+    "flowersNote": "not_into",
+    "chocolatesNote": "no_favourites",
+    "matched": {}
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "lilies"
+    ],
+    "chocolates": [
+     "milk"
+    ],
+    "allergies": [],
+    "diet": "vegan"
+   },
+   "expected": {
+    "flowers": [
+     "white-lilies",
+     "orchid-lily-luxe",
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "dark-70-duo",
+     "dark-orange-thins",
+     "vegan-almond-rocks"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "white-lilies": [
+      "lilies"
+     ],
+     "orchid-lily-luxe": [
+      "lilies"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "sunflowers"
+    ],
+    "chocolates": [
+     "fruit_nut"
+    ],
+    "allergies": [],
+    "diet": "jain"
+   },
+   "expected": {
+    "flowers": [
+     "sunflower-sunshine",
+     "sunflower-rose-mix",
+     "seasonal-mixed",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "fruit-nut-slab",
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "dark-orange-thins",
+     "white-raspberry",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "hazelnut-praline",
+     "dark-truffles-9",
+     "assorted-truffles-16"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "sunflower-sunshine": [
+      "sunflowers"
+     ],
+     "sunflower-rose-mix": [
+      "sunflowers"
+     ],
+     "fruit-nut-slab": [
+      "fruit_nut"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [],
+    "chocolates": [],
+    "allergies": [],
+    "diet": "nonveg"
+   },
+   "expected": {
+    "flowers": [
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "white-raspberry",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "caramel-brownie-bites",
+     "hazelnut-praline",
+     "dark-truffles-9",
+     "assorted-truffles-16"
+    ],
+    "flowersNote": "no_favourites",
+    "chocolatesNote": "no_favourites",
+    "matched": {}
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [],
+    "chocolates": [
+     "hazelnut"
+    ],
+    "allergies": [],
+    "diet": "vegan"
+   },
+   "expected": {
+    "flowers": [
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "dark-70-duo",
+     "dark-orange-thins",
+     "vegan-almond-rocks"
+    ],
+    "flowersNote": "no_favourites",
+    "chocolatesNote": null,
+    "matched": {}
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [],
+    "chocolates": [
+     "truffles",
+     "caramel"
+    ],
+    "allergies": [],
+    "diet": "jain"
+   },
+   "expected": {
+    "flowers": [
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "sea-salt-caramel",
+     "dark-truffles-9",
+     "assorted-truffles-16",
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "white-raspberry",
+     "vegan-almond-rocks",
+     "hazelnut-praline"
+    ],
+    "flowersNote": "no_favourites",
+    "chocolatesNote": null,
+    "matched": {
+     "dark-truffles-9": [
+      "truffles"
+     ],
+     "assorted-truffles-16": [
+      "truffles"
+     ],
+     "sea-salt-caramel": [
+      "caramel"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "sunflowers",
+     "roses"
+    ],
+    "chocolates": [
+     "caramel"
+    ],
+    "allergies": [],
+    "diet": "jain"
+   },
+   "expected": {
+    "flowers": [
+     "single-rose",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "sunflower-rose-mix",
+     "seasonal-mixed",
+     "orchid-lily-luxe",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "sea-salt-caramel",
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "white-raspberry",
+     "vegan-almond-rocks",
+     "hazelnut-praline",
+     "dark-truffles-9",
+     "assorted-truffles-16"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "classic-red-roses": [
+      "roses"
+     ],
+     "blush-pink-roses": [
+      "roses"
+     ],
+     "single-rose": [
+      "roses"
+     ],
+     "sunflower-sunshine": [
+      "sunflowers"
+     ],
+     "sunflower-rose-mix": [
+      "sunflowers",
+      "roses"
+     ],
+     "sea-salt-caramel": [
+      "caramel"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "sunflowers"
+    ],
+    "chocolates": [],
+    "allergies": [],
+    "diet": "jain"
+   },
+   "expected": {
+    "flowers": [
+     "sunflower-sunshine",
+     "sunflower-rose-mix",
+     "seasonal-mixed",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "white-raspberry",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "hazelnut-praline",
+     "dark-truffles-9",
+     "assorted-truffles-16"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": "no_favourites",
+    "matched": {
+     "sunflower-sunshine": [
+      "sunflowers"
+     ],
+     "sunflower-rose-mix": [
+      "sunflowers"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "orchids",
+     "sunflowers"
+    ],
+    "chocolates": [
+     "milk"
+    ],
+    "allergies": [
+     "soy"
+    ],
+    "diet": "vegan"
+   },
+   "expected": {
+    "flowers": [
+     "sunflower-sunshine",
+     "sunflower-rose-mix",
+     "purple-orchid",
+     "orchid-lily-luxe",
+     "seasonal-mixed",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "dark-orange-thins",
+     "vegan-almond-rocks"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "sunflower-sunshine": [
+      "sunflowers"
+     ],
+     "sunflower-rose-mix": [
+      "sunflowers"
+     ],
+     "purple-orchid": [
+      "orchids"
+     ],
+     "orchid-lily-luxe": [
+      "orchids"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "none"
+    ],
+    "chocolates": [],
+    "allergies": [],
+    "diet": "jain"
+   },
+   "expected": {
+    "flowers": [],
+    "chocolates": [
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "white-raspberry",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "hazelnut-praline",
+     "dark-truffles-9",
+     "assorted-truffles-16"
+    ],
+    "flowersNote": "not_into",
+    "chocolatesNote": "no_favourites",
+    "matched": {}
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [],
+    "chocolates": [
+     "none"
+    ],
+    "allergies": [
+     "nuts",
+     "seafood"
+    ],
+    "diet": "veg"
+   },
+   "expected": {
+    "flowers": [
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [],
+    "flowersNote": "no_favourites",
+    "chocolatesNote": "not_into",
+    "matched": {}
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "orchids"
+    ],
+    "chocolates": [
+     "caramel",
+     "milk"
+    ],
+    "allergies": [
+     "seafood",
+     "egg"
+    ],
+    "diet": "vegan"
+   },
+   "expected": {
+    "flowers": [
+     "purple-orchid",
+     "orchid-lily-luxe",
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "dark-70-duo",
+     "dark-orange-thins",
+     "vegan-almond-rocks"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "purple-orchid": [
+      "orchids"
+     ],
+     "orchid-lily-luxe": [
+      "orchids"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [],
+    "chocolates": [
+     "white"
+    ],
+    "allergies": [],
+    "diet": null
+   },
+   "expected": {
+    "flowers": [
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "white-raspberry",
+     "assorted-truffles-16",
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "caramel-brownie-bites",
+     "hazelnut-praline",
+     "dark-truffles-9"
+    ],
+    "flowersNote": "no_favourites",
+    "chocolatesNote": null,
+    "matched": {
+     "assorted-truffles-16": [
+      "white"
+     ],
+     "white-raspberry": [
+      "white"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "tulips"
+    ],
+    "chocolates": [],
+    "allergies": [],
+    "diet": "nonveg"
+   },
+   "expected": {
+    "flowers": [
+     "tulip-trio",
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid"
+    ],
+    "chocolates": [
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "white-raspberry",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "caramel-brownie-bites",
+     "hazelnut-praline",
+     "dark-truffles-9",
+     "assorted-truffles-16"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": "no_favourites",
+    "matched": {
+     "tulip-trio": [
+      "tulips"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "sunflowers",
+     "tulips"
+    ],
+    "chocolates": [
+     "hazelnut"
+    ],
+    "allergies": [
+     "seafood"
+    ],
+    "diet": "nonveg"
+   },
+   "expected": {
+    "flowers": [
+     "sunflower-sunshine",
+     "sunflower-rose-mix",
+     "tulip-trio",
+     "seasonal-mixed",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid"
+    ],
+    "chocolates": [
+     "hazelnut-praline",
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "white-raspberry",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "caramel-brownie-bites",
+     "dark-truffles-9",
+     "assorted-truffles-16"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "sunflower-sunshine": [
+      "sunflowers"
+     ],
+     "sunflower-rose-mix": [
+      "sunflowers"
+     ],
+     "tulip-trio": [
+      "tulips"
+     ],
+     "hazelnut-praline": [
+      "hazelnut"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [],
+    "chocolates": [
+     "dark"
+    ],
+    "allergies": [
+     "seafood",
+     "dairy"
+    ],
+    "diet": "nonveg"
+   },
+   "expected": {
+    "flowers": [
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "dark-70-duo",
+     "dark-orange-thins",
+     "vegan-almond-rocks"
+    ],
+    "flowersNote": "no_favourites",
+    "chocolatesNote": null,
+    "matched": {
+     "dark-70-duo": [
+      "dark"
+     ],
+     "dark-orange-thins": [
+      "dark"
+     ],
+     "vegan-almond-rocks": [
+      "dark"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [],
+    "chocolates": [],
+    "allergies": [],
+    "diet": "veg"
+   },
+   "expected": {
+    "flowers": [
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "white-raspberry",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "hazelnut-praline",
+     "dark-truffles-9",
+     "assorted-truffles-16"
+    ],
+    "flowersNote": "no_favourites",
+    "chocolatesNote": "no_favourites",
+    "matched": {}
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "orchids"
+    ],
+    "chocolates": [
+     "white",
+     "milk"
+    ],
+    "allergies": [],
+    "diet": "veg"
+   },
+   "expected": {
+    "flowers": [
+     "purple-orchid",
+     "orchid-lily-luxe",
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "milk-hearts",
+     "gf-milk-minis",
+     "fruit-nut-slab",
+     "white-raspberry",
+     "sea-salt-caramel",
+     "hazelnut-praline",
+     "assorted-truffles-16",
+     "dark-70-duo",
+     "dark-orange-thins",
+     "vegan-almond-rocks",
+     "dark-truffles-9"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "purple-orchid": [
+      "orchids"
+     ],
+     "orchid-lily-luxe": [
+      "orchids"
+     ],
+     "assorted-truffles-16": [
+      "milk",
+      "white"
+     ],
+     "milk-hearts": [
+      "milk"
+     ],
+     "gf-milk-minis": [
+      "milk"
+     ],
+     "white-raspberry": [
+      "white"
+     ],
+     "hazelnut-praline": [
+      "milk"
+     ],
+     "sea-salt-caramel": [
+      "milk"
+     ],
+     "fruit-nut-slab": [
+      "milk"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "none"
+    ],
+    "chocolates": [],
+    "allergies": [],
+    "diet": "egg"
+   },
+   "expected": {
+    "flowers": [],
+    "chocolates": [
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "white-raspberry",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "caramel-brownie-bites",
+     "hazelnut-praline",
+     "dark-truffles-9",
+     "assorted-truffles-16"
+    ],
+    "flowersNote": "not_into",
+    "chocolatesNote": "no_favourites",
+    "matched": {}
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "sunflowers",
+     "mixed"
+    ],
+    "chocolates": [
+     "caramel"
+    ],
+    "allergies": [],
+    "diet": "jain"
+   },
+   "expected": {
+    "flowers": [
+     "sunflower-sunshine",
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "sea-salt-caramel",
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "white-raspberry",
+     "vegan-almond-rocks",
+     "hazelnut-praline",
+     "dark-truffles-9",
+     "assorted-truffles-16"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "sunflower-sunshine": [
+      "sunflowers"
+     ],
+     "sunflower-rose-mix": [
+      "sunflowers",
+      "mixed"
+     ],
+     "orchid-lily-luxe": [
+      "mixed"
+     ],
+     "seasonal-mixed": [
+      "mixed"
+     ],
+     "sea-salt-caramel": [
+      "caramel"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "mixed",
+     "orchids"
+    ],
+    "chocolates": [
+     "dark",
+     "truffles"
+    ],
+    "allergies": [],
+    "diet": "nonveg"
+   },
+   "expected": {
+    "flowers": [
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "purple-orchid",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "dark-70-duo",
+     "dark-orange-thins",
+     "vegan-almond-rocks",
+     "dark-truffles-9",
+     "assorted-truffles-16",
+     "milk-hearts",
+     "gf-milk-minis",
+     "fruit-nut-slab",
+     "white-raspberry",
+     "sea-salt-caramel",
+     "caramel-brownie-bites",
+     "hazelnut-praline"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "sunflower-rose-mix": [
+      "mixed"
+     ],
+     "purple-orchid": [
+      "orchids"
+     ],
+     "orchid-lily-luxe": [
+      "orchids",
+      "mixed"
+     ],
+     "seasonal-mixed": [
+      "mixed"
+     ],
+     "dark-70-duo": [
+      "dark"
+     ],
+     "dark-orange-thins": [
+      "dark"
+     ],
+     "vegan-almond-rocks": [
+      "dark"
+     ],
+     "dark-truffles-9": [
+      "truffles",
+      "dark"
+     ],
+     "assorted-truffles-16": [
+      "truffles",
+      "dark"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "orchids"
+    ],
+    "chocolates": [
+     "none"
+    ],
+    "allergies": [],
+    "diet": "jain"
+   },
+   "expected": {
+    "flowers": [
+     "purple-orchid",
+     "orchid-lily-luxe",
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "tulip-trio"
+    ],
+    "chocolates": [],
+    "flowersNote": null,
+    "chocolatesNote": "not_into",
+    "matched": {
+     "purple-orchid": [
+      "orchids"
+     ],
+     "orchid-lily-luxe": [
+      "orchids"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "gerberas"
+    ],
+    "chocolates": [
+     "dark",
+     "hazelnut"
+    ],
+    "allergies": [
+     "egg",
+     "soy"
+    ],
+    "diet": "egg"
+   },
+   "expected": {
+    "flowers": [
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "dark-orange-thins",
+     "vegan-almond-rocks",
+     "dark-truffles-9",
+     "gf-milk-minis",
+     "white-raspberry"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "gerbera-rainbow": [
+      "gerberas"
+     ],
+     "mini-gerbera-jar": [
+      "gerberas"
+     ],
+     "dark-orange-thins": [
+      "dark"
+     ],
+     "vegan-almond-rocks": [
+      "dark"
+     ],
+     "dark-truffles-9": [
+      "dark"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [],
+    "chocolates": [],
+    "allergies": [
+     "egg"
+    ],
+    "diet": "veg"
+   },
+   "expected": {
+    "flowers": [
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "white-raspberry",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "hazelnut-praline",
+     "dark-truffles-9",
+     "assorted-truffles-16"
+    ],
+    "flowersNote": "no_favourites",
+    "chocolatesNote": "no_favourites",
+    "matched": {}
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "orchids",
+     "lilies"
+    ],
+    "chocolates": [],
+    "allergies": [],
+    "diet": "vegan"
+   },
+   "expected": {
+    "flowers": [
+     "white-lilies",
+     "purple-orchid",
+     "orchid-lily-luxe",
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "dark-70-duo",
+     "dark-orange-thins",
+     "vegan-almond-rocks"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": "no_favourites",
+    "matched": {
+     "white-lilies": [
+      "lilies"
+     ],
+     "purple-orchid": [
+      "orchids"
+     ],
+     "orchid-lily-luxe": [
+      "orchids",
+      "lilies"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "orchids",
+     "gerberas"
+    ],
+    "chocolates": [
+     "fruit_nut",
+     "truffles"
+    ],
+    "allergies": [],
+    "diet": "vegan"
+   },
+   "expected": {
+    "flowers": [
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "purple-orchid",
+     "orchid-lily-luxe",
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "single-rose",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "dark-70-duo",
+     "dark-orange-thins",
+     "vegan-almond-rocks"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "purple-orchid": [
+      "orchids"
+     ],
+     "orchid-lily-luxe": [
+      "orchids"
+     ],
+     "gerbera-rainbow": [
+      "gerberas"
+     ],
+     "mini-gerbera-jar": [
+      "gerberas"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "tulips"
+    ],
+    "chocolates": [
+     "truffles",
+     "fruit_nut"
+    ],
+    "allergies": [
+     "seafood"
+    ],
+    "diet": "veg"
+   },
+   "expected": {
+    "flowers": [
+     "tulip-trio",
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid"
+    ],
+    "chocolates": [
+     "fruit-nut-slab",
+     "dark-truffles-9",
+     "assorted-truffles-16",
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "dark-orange-thins",
+     "white-raspberry",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "hazelnut-praline"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "tulip-trio": [
+      "tulips"
+     ],
+     "dark-truffles-9": [
+      "truffles"
+     ],
+     "assorted-truffles-16": [
+      "truffles"
+     ],
+     "fruit-nut-slab": [
+      "fruit_nut"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "none"
+    ],
+    "chocolates": [
+     "truffles"
+    ],
+    "allergies": [
+     "soy"
+    ],
+    "diet": "nonveg"
+   },
+   "expected": {
+    "flowers": [],
+    "chocolates": [
+     "dark-truffles-9",
+     "gf-milk-minis",
+     "dark-orange-thins",
+     "white-raspberry",
+     "vegan-almond-rocks",
+     "caramel-brownie-bites"
+    ],
+    "flowersNote": "not_into",
+    "chocolatesNote": null,
+    "matched": {
+     "dark-truffles-9": [
+      "truffles"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "mixed",
+     "tulips"
+    ],
+    "chocolates": [
+     "milk"
+    ],
+    "allergies": [
+     "soy",
+     "seafood"
+    ],
+    "diet": "nonveg"
+   },
+   "expected": {
+    "flowers": [
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "tulip-trio",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid"
+    ],
+    "chocolates": [
+     "gf-milk-minis",
+     "dark-orange-thins",
+     "white-raspberry",
+     "vegan-almond-rocks",
+     "caramel-brownie-bites",
+     "dark-truffles-9"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "sunflower-rose-mix": [
+      "mixed"
+     ],
+     "tulip-trio": [
+      "tulips"
+     ],
+     "orchid-lily-luxe": [
+      "mixed"
+     ],
+     "seasonal-mixed": [
+      "mixed"
+     ],
+     "gf-milk-minis": [
+      "milk"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "lilies",
+     "tulips"
+    ],
+    "chocolates": [
+     "caramel",
+     "dark"
+    ],
+    "allergies": [],
+    "diet": "nonveg"
+   },
+   "expected": {
+    "flowers": [
+     "white-lilies",
+     "tulip-trio",
+     "orchid-lily-luxe",
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "purple-orchid"
+    ],
+    "chocolates": [
+     "dark-70-duo",
+     "dark-orange-thins",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "caramel-brownie-bites",
+     "dark-truffles-9",
+     "assorted-truffles-16",
+     "milk-hearts",
+     "gf-milk-minis",
+     "fruit-nut-slab",
+     "white-raspberry",
+     "hazelnut-praline"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "white-lilies": [
+      "lilies"
+     ],
+     "tulip-trio": [
+      "tulips"
+     ],
+     "orchid-lily-luxe": [
+      "lilies"
+     ],
+     "dark-70-duo": [
+      "dark"
+     ],
+     "dark-orange-thins": [
+      "dark"
+     ],
+     "vegan-almond-rocks": [
+      "dark"
+     ],
+     "dark-truffles-9": [
+      "dark"
+     ],
+     "assorted-truffles-16": [
+      "dark"
+     ],
+     "sea-salt-caramel": [
+      "caramel"
+     ],
+     "caramel-brownie-bites": [
+      "caramel"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [],
+    "chocolates": [],
+    "allergies": [],
+    "diet": "veg"
+   },
+   "expected": {
+    "flowers": [
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "milk-hearts",
+     "gf-milk-minis",
+     "dark-70-duo",
+     "fruit-nut-slab",
+     "dark-orange-thins",
+     "white-raspberry",
+     "sea-salt-caramel",
+     "vegan-almond-rocks",
+     "hazelnut-praline",
+     "dark-truffles-9",
+     "assorted-truffles-16"
+    ],
+    "flowersNote": "no_favourites",
+    "chocolatesNote": "no_favourites",
+    "matched": {}
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "gerberas"
+    ],
+    "chocolates": [
+     "dark"
+    ],
+    "allergies": [],
+    "diet": null
+   },
+   "expected": {
+    "flowers": [
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "dark-70-duo",
+     "dark-orange-thins",
+     "vegan-almond-rocks",
+     "dark-truffles-9",
+     "assorted-truffles-16",
+     "milk-hearts",
+     "gf-milk-minis",
+     "fruit-nut-slab",
+     "white-raspberry",
+     "sea-salt-caramel",
+     "caramel-brownie-bites",
+     "hazelnut-praline"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "gerbera-rainbow": [
+      "gerberas"
+     ],
+     "mini-gerbera-jar": [
+      "gerberas"
+     ],
+     "dark-70-duo": [
+      "dark"
+     ],
+     "dark-orange-thins": [
+      "dark"
+     ],
+     "vegan-almond-rocks": [
+      "dark"
+     ],
+     "dark-truffles-9": [
+      "dark"
+     ],
+     "assorted-truffles-16": [
+      "dark"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "roses"
+    ],
+    "chocolates": [
+     "none"
+    ],
+    "allergies": [],
+    "diet": "egg"
+   },
+   "expected": {
+    "flowers": [
+     "single-rose",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "sunflower-rose-mix",
+     "seasonal-mixed",
+     "orchid-lily-luxe",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [],
+    "flowersNote": null,
+    "chocolatesNote": "not_into",
+    "matched": {
+     "classic-red-roses": [
+      "roses"
+     ],
+     "blush-pink-roses": [
+      "roses"
+     ],
+     "single-rose": [
+      "roses"
+     ],
+     "sunflower-rose-mix": [
+      "roses"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [
+     "gerberas",
+     "roses"
+    ],
+    "chocolates": [
+     "milk",
+     "white"
+    ],
+    "allergies": [],
+    "diet": "vegan"
+   },
+   "expected": {
+    "flowers": [
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "sunflower-rose-mix",
+     "seasonal-mixed",
+     "orchid-lily-luxe",
+     "sunflower-sunshine",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "dark-70-duo",
+     "dark-orange-thins",
+     "vegan-almond-rocks"
+    ],
+    "flowersNote": null,
+    "chocolatesNote": null,
+    "matched": {
+     "classic-red-roses": [
+      "roses"
+     ],
+     "blush-pink-roses": [
+      "roses"
+     ],
+     "single-rose": [
+      "roses"
+     ],
+     "sunflower-rose-mix": [
+      "roses"
+     ],
+     "gerbera-rainbow": [
+      "gerberas"
+     ],
+     "mini-gerbera-jar": [
+      "gerberas"
+     ]
+    }
+   }
+  },
+  {
+   "recipient": {
+    "flowers": [],
+    "chocolates": [],
+    "allergies": [],
+    "diet": "vegan"
+   },
+   "expected": {
+    "flowers": [
+     "seasonal-mixed",
+     "sunflower-rose-mix",
+     "orchid-lily-luxe",
+     "single-rose",
+     "mini-gerbera-jar",
+     "gerbera-rainbow",
+     "sunflower-sunshine",
+     "blush-pink-roses",
+     "classic-red-roses",
+     "white-lilies",
+     "purple-orchid",
+     "tulip-trio"
+    ],
+    "chocolates": [
+     "dark-70-duo",
+     "dark-orange-thins",
+     "vegan-almond-rocks"
+    ],
+    "flowersNote": "no_favourites",
+    "chocolatesNote": "no_favourites",
+    "matched": {}
+   }
+  }
+ ]
+}

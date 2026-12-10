@@ -1,0 +1,286 @@
+{
+ "cases": [
+  {
+   "text": "",
+   "action": "ok",
+   "reasons": []
+  },
+  {
+   "text": "   ",
+   "action": "ok",
+   "reasons": []
+  },
+  {
+   "text": "hey, how was your weekend?",
+   "action": "ok",
+   "reasons": []
+  },
+  {
+   "text": "Let's meet at 7:30 at Bean & Bloom",
+   "action": "ok",
+   "reasons": []
+  },
+  {
+   "text": "I scored 9876 points lol",
+   "action": "ok",
+   "reasons": []
+  },
+  {
+   "text": "My pin is 560038",
+   "action": "ok",
+   "reasons": []
+  },
+  {
+   "text": "Call me on 98765 43210",
+   "action": "warn",
+   "reasons": [
+    "phone"
+   ]
+  },
+  {
+   "text": "my number is +91-9876543210",
+   "action": "warn",
+   "reasons": [
+    "phone"
+   ]
+  },
+  {
+   "text": "+91 98765-43210 whatsapp me",
+   "action": "warn",
+   "reasons": [
+    "phone"
+   ]
+  },
+  {
+   "text": "5123456789 is not a mobile",
+   "action": "ok",
+   "reasons": []
+  },
+  {
+   "text": "pay me at asha.k@okaxis",
+   "action": "warn",
+   "reasons": [
+    "upi"
+   ]
+  },
+  {
+   "text": "UPI: rohan99@ybl",
+   "action": "warn",
+   "reasons": [
+    "upi"
+   ]
+  },
+  {
+   "text": "email me at rohan@gmail.com",
+   "action": "warn",
+   "reasons": [
+    "link"
+   ]
+  },
+  {
+   "text": "see www.example.com",
+   "action": "warn",
+   "reasons": [
+    "link"
+   ]
+  },
+  {
+   "text": "https://insta.gram/me",
+   "action": "warn",
+   "reasons": [
+    "link"
+   ]
+  },
+  {
+   "text": "check out starlit.in/blog",
+   "action": "warn",
+   "reasons": [
+    "link"
+   ]
+  },
+  {
+   "text": "I love the .com era",
+   "action": "ok",
+   "reasons": []
+  },
+  {
+   "text": "can you send me 5000? it's urgent",
+   "action": "warn",
+   "reasons": [
+    "money"
+   ]
+  },
+  {
+   "text": "need money for my mother",
+   "action": "warn",
+   "reasons": [
+    "money"
+   ]
+  },
+  {
+   "text": "I have a great crypto investment plan",
+   "action": "warn",
+   "reasons": [
+    "money"
+   ]
+  },
+  {
+   "text": "buy me a gift card?",
+   "action": "warn",
+   "reasons": [
+    "money"
+   ]
+  },
+  {
+   "text": "urgent!! I need a transfer of money today",
+   "action": "warn",
+   "reasons": [
+    "money"
+   ]
+  },
+  {
+   "text": "I paid 300 for coffee",
+   "action": "ok",
+   "reasons": []
+  },
+  {
+   "text": "you b1tch",
+   "action": "hide",
+   "reasons": [
+    "abuse"
+   ]
+  },
+  {
+   "text": "chutiyaaaa",
+   "action": "hide",
+   "reasons": [
+    "abuse"
+   ]
+  },
+  {
+   "text": "CHUTIYA",
+   "action": "hide",
+   "reasons": [
+    "abuse"
+   ]
+  },
+  {
+   "text": "I'll kill you",
+   "action": "hide",
+   "reasons": [
+    "abuse"
+   ]
+  },
+  {
+   "text": "i will hurt you",
+   "action": "hide",
+   "reasons": [
+    "abuse"
+   ]
+  },
+  {
+   "text": "send me nudes",
+   "action": "hide",
+   "reasons": [
+    "abuse"
+   ]
+  },
+  {
+   "text": "show me your body",
+   "action": "hide",
+   "reasons": [
+    "abuse"
+   ]
+  },
+  {
+   "text": "kill yourself",
+   "action": "hide",
+   "reasons": [
+    "abuse"
+   ]
+  },
+  {
+   "text": "this skill is great",
+   "action": "ok",
+   "reasons": []
+  },
+  {
+   "text": "that movie was killer",
+   "action": "ok",
+   "reasons": []
+  },
+  {
+   "text": "Scunthorpe is a town",
+   "action": "ok",
+   "reasons": []
+  },
+  {
+   "text": "bitchin' playlist",
+   "action": "ok",
+   "reasons": []
+  },
+  {
+   "text": "the class assignment",
+   "action": "ok",
+   "reasons": []
+  },
+  {
+   "text": "harami haha jk",
+   "action": "hide",
+   "reasons": [
+    "abuse"
+   ]
+  },
+  {
+   "text": "wow gandu",
+   "action": "hide",
+   "reasons": [
+    "abuse"
+   ]
+  },
+  {
+   "text": "assam tea",
+   "action": "ok",
+   "reasons": []
+  },
+  {
+   "text": "Glassy",
+   "action": "ok",
+   "reasons": []
+  },
+  {
+   "text": "B!tch",
+   "action": "hide",
+   "reasons": [
+    "abuse"
+   ]
+  },
+  {
+   "text": "5lut",
+   "action": "hide",
+   "reasons": [
+    "abuse"
+   ]
+  },
+  {
+   "text": "Dinner at 8? I'll share the address on chat",
+   "action": "ok",
+   "reasons": []
+  },
+  {
+   "text": "😊😊😊",
+   "action": "ok",
+   "reasons": []
+  },
+  {
+   "text": "Hiiiii",
+   "action": "ok",
+   "reasons": []
+  },
+  {
+   "text": "मुझे चाय पसंद है",
+   "action": "ok",
+   "reasons": []
+  }
+ ]
+}
